@@ -1,5 +1,14 @@
 # Publish — nachite-quote
 
+Where this gets posted is still open with the owner (not part of UmaAI Studio). Nothing below is planned yet.
+
+## Audio sources (v1, 29 Nov)
+
+- **Voice:** Gemini TTS (`gemini-3.8-flash-tts`, voice Achird), AI narration, draft; may be swapped for the owner's own voice.
+- **Music:** none. No soft-piano track is on the laptop; the only royalty-free tracks here are devotional
+  ("Dreams Of River Ganga", Hanu Dixit, and "Raag Hamsadhwani", both YouTube Audio Library), which don't fit this mood.
+  If music is wanted: pick a soft piano track in the YouTube Audio Library (or the app's own library at posting) and note it here.
+
 ## Hook check (before posting; the first AI reel lost viewers in 2 s)
 
 - [ ] **First frame** is the strongest image (a face or the hero shot), not a slow detail or dark frame

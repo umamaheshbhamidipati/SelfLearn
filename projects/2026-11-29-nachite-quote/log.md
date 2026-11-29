@@ -41,4 +41,17 @@ One lesson (also add to `docs/lessons.md`):
 - Gotcha: Chrome stopped saving Gemini downloads after ~4 in a row (Gemini still said "Image downloaded"); reloading
   the chat page fixed it. Downloads keep the server's old mtime, so pick new files by ctime against a marker file,
   never `ls -t` (two stray older Gemini files in ~/Downloads were picked by mistake, then put back).
-- Next (after owner answers on stills, series name and voice): voice, music, zoom cut. Not started.
+- Owner OK on the stills ("Ok", 29 Nov).
+
+## 2026-11-29 (v1 cut)
+- **Voice:** `narration.txt` (the 5 lines word for word) → `scripts/tts.sh` Achird, 1 TTS request, no style prefix →
+  `media/audio/vo-raw.wav` 20.4 s. Gemini transcription: lines 1-4 present, no non-Telugu speech (it skipped the short last
+  line; silencedetect shows a separate ~1 s segment at 19.4 s). Line starts: 0, 3.6, 7.9, 12.4 (4b at 15.26), 19.4 s.
+  Not checked by ear.
+- **Music:** none. No soft-piano track on the laptop (only the devotional Hanu Dixit / Raag Hamsadhwani tracks); noted in `publish.md`.
+- **Cut:** `build.sh` + `captions.ass` → `media/out/nachite-v1.mp4`, 21.6 s, 1080x1920, 30 fps, -16.3 LUFS, 8.3 MB.
+  Shots timed to the voice (s1 3.8 / s2 4.3 / s3 4.45 / s4a 2.9 / s4b 4.05 / loop 2.1 s), hard cuts in the pauses.
+  Stills pre-scaled 4x before zoompan. Zooms anchored bottom-right so Gemini's sparkle stays in every frame
+  (so s2 is a slow pull-out, not a pan toward her). Captions Noto Sans Telugu, "సేకరణ" in the last 2 s; the last shot is
+  s1's first frame (first vs last frame diff 0.8/255). No branding. Render 5.5 min on the laptop.
+- Preview sent to Telegram (video): "OK, or what to change (voice / music / timing)?". Waiting on owner. 0 credits.
