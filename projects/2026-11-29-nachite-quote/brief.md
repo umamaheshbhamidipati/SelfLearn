@@ -11,7 +11,7 @@ so this brief is Claude's reading of it: a Telugu quote Reel in the illustrated 
 - **Style:** painted Indian anime/illustration (refs 4–8): soft light, rain, sunsets, young adults (20–35).
 - **Credit budget: 0.** UmaAI credits are PAUSED (26 Nov). Stills in Gemini (free) + push-in/pan zooms in ffmpeg.
   Voice: owner's own voice (best) or Gemini free TTS (10/day). Music: YouTube Audio Library soft piano.
-- **New series:** first non-devotional UmaAI video. Own playlist + title prefix, e.g. "మనసు మాట" (name to be OK'd).
+- **Channel: NOT UmaAI Studio** (owner, 29 Nov: "It's not part of Uma AI Studio"). Where it posts: to be confirmed by the owner.
 - **What I want to learn:** does a quote Reel (no story, pure mood) beat devotional on watch time and shares?
 
 ## Rules for the refs
