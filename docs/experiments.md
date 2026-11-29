@@ -7,8 +7,8 @@ Owner approves every merge, publish and spend.
 
 | ID | Video | Variable changed (vs previous) | Hypothesis | Success metric (set before posting) | Status | Verdict |
 |---|---|---|---|---|---|---|
-| E1 | Karthika Deepam | Save/share call-to-action in the caption | A "save / share with family" line produces the first saves (baseline 0 saves on both Diwali posts) | Saves > 0 on Instagram at 7 days | planned (post Mon 16 Nov) | |
-| E2 | Karthika Deepam | AI narrator (Achird) instead of the owner's voice | Full narration holds viewers longer than the Diwali reels' short voice-over | Instagram avg watch > 4 s (Lakshmi reel) | planned | |
+| E1 | Karthika Deepam | Save/share call-to-action in the caption | A "save / share with family" line produces the first saves (baseline 0 saves on both Diwali posts) | Saves > 0 on Instagram at 7 days | planned (post Mon 16 Nov) | **Inconclusive (not measured)**, 29 Nov: no Instagram Karthika post is registered in `docs/posts.csv`, so no 7-day Instagram reading exists |
+| E2 | Karthika Deepam | AI narrator (Achird) instead of the owner's voice | Full narration holds viewers longer than the Diwali reels' short voice-over | Instagram avg watch > 4 s (Lakshmi reel) | planned | **Inconclusive (not measured)**, 29 Nov: same reason as E1. (YouTube, not the pre-set metric: 0:14 avg, 68% viewed at 5d, 21 Nov) |
 
 | E6 | Tripurasura Ep 3 (Tue 24 Nov) | A follow ask: end-card line + caption line + pinned comment (one bundled variable; Ep 1 and Ep 2 of the same series have none) | Viewers who finish a series don't know there is more; asking turns a few of them into followers (21 Nov: 99%+ of IG views are non-followers, Tenali 23,846 views gave 2 follows and 2 profile visits) | Instagram follows per 1,000 views at 7 days: Ep 3 at least 2x the average of Ep 1 and Ep 2, and at least 5 follows. Otherwise inconclusive | planned 21 Nov; wording owner APPROVED 21 Nov ("Approve as is") | |
 
@@ -27,6 +27,12 @@ E1 and E2 are measured on Instagram, but `docs/posts.csv` has no Instagram post 
 15-16 Nov lesson says the Instagram one went out from the personal account with a song). Owner to confirm whether it exists and
 its link; if it does not, E1/E2 have no reading and stay **inconclusive (not measured)**. E6 needs Instagram 7d readings on
 28 Nov, 29 Nov and 1 Dec.
+
+**Check 29 Nov (weekly growth check):** E1 and E2 written as inconclusive (not measured), see the table; the owner never
+confirmed an Instagram Karthika post. E6: Ep 3 is 5 days old (posted 24 Nov), so no verdict yet; its 7-day Instagram reading is
+due 1 Dec and none of the Tripurasura Instagram readings (Ep 1, 2 or 3) has been taken (no Meta automation; needs owner screenshots).
+YouTube side of E6, not part of the verdict: subscribers per ~1,000 views (rounded Studio views) Ep 1 ~1.1 (2 / 1.9K, 7d),
+Ep 2 ~1.8 (5 / 2.8K, 7d), Ep 3 with the subscribe ask ~3.1 (4 / 1.3K, 5d). Same finale and festival-day confounds apply.
 
 Template for new rows: ID, video, variable, hypothesis, metric + threshold, status, verdict (keep / revert / inconclusive).
 

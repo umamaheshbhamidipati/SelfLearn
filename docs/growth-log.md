@@ -152,3 +152,50 @@ most YouTube ones were read yesterday (21 Nov), and the Instagram/Facebook ones 
 3. **Point Tripurasura viewers at the series.** The series is pulling Shorts-feed traffic (Ep 2: 1.5K in 4 h). On YouTube, set each
    Tripurasura Short's related video to the next episode (Ep 1 → Ep 2, Ep 2 → Ep 3 once public) so the 63% who stay have a one-tap path
    to the next part; read Ep 1's subscribers at 3d (24 Nov) against today's +2.
+
+## 2026-11-29 (weekly growth check, scheduled, about 10:10 IST)
+
+YouTube Studio read in Chrome (read-only, since-published figures; Studio lags ~2 days). **Instagram and Facebook not read:**
+after the second Meta flag (24 Nov) there is no Meta browser automation, and this run had no owner to ask. Five rows added to
+`docs/metrics.csv` (Tripurasura Ep 1, Ep 2 and the long-form at 7d; Tripurasura Ep 3 at 5d; Chandra at 6d). The Diwali Lakshmi
+"After 7 days" table was already filled on 22 Nov; no new Diwali reading this week.
+
+| UmaAI Studio (YouTube) | 2026-11-29 | Change since 2026-11-22 |
+|---|---|---|
+| Total subscribers | **57** | 43 → +14 |
+| Views, last 28 days | 16.1K | 8.0K → about 2x |
+| Watch time, last 28 days | 61.5 h | 31.3 h |
+| Subscribers, last 28 days | +56 | +36 |
+| Last 7 days | 8.1K views, 30.2 h, +20 subscribers | |
+| 48-hour views | **46** | 4,205 → views stopped (no upload since 24 Nov) |
+| Traffic, 28 days | Suggested videos 71%, browse 18% | Suggested 83% |
+| Audience | 99% new viewers; top group male 25–34 | same |
+| Channel page | Diya avatar and banner show; 57 subscribers, "14 videos" | 22 Nov said 17 videos (not checked why) |
+| Top content, 28 days | Tenali 4.4K, Tripurasura Ep 2 2.8K, Chandra 2.4K | |
+
+| Post | Age | Views | Stayed / swiped | Subs | Subs per ~1K views | Likes | Other |
+|---|---|---|---|---|---|---|---|
+| Tripurasura Ep 1 | 7d (day 8) | ~1.9K | 63.7% / 36.3% | +2 | ~1.1 | 36 | 8.4 watch h; 48h views 2 |
+| Tripurasura Ep 2 | 7d | ~2.8K | 57.1% / 42.9% | +5 | ~1.8 | 82 | 10.1 watch h; 48h views 3 |
+| Tripurasura Ep 3 (subscribe ask) | 5d | ~1.3K | 49.0% / 51.0% | +4 | ~3.1 | 25 | 66% viewed; 4.4 watch h |
+| Chandra | 6d | ~2.4K | 49.9% / 50.1% | +6 | ~2.5 | 73 | 8.6 watch h |
+| Samudra Manthan full (16:9) | 7d (day 8) | 69 | — | 0 | 0 | | 0:53 (34%); **4.0K impressions, CTR 1.0%, both unchanged since day 1** |
+
+- The channel doubled its 28-day views and passed 50 subscribers, but every Short's reach ended within 2-3 days, and with no upload
+  from 25 to 29 Nov the 48-hour views fell from 4,205 to 46. Reach is set by how often we post, not by the back catalogue.
+- Subscribers per view rose on the newer Shorts (Ep 3 with the subscribe ask ~3.1 per 1,000, Chandra ~2.5) against Ep 1 ~1.1. Ep 3 is
+  the finale and posted on a festival day, and these use rounded view counts: a hint only. E6's real verdict is on Instagram (1 Dec).
+- The long-form got no impressions after day 1: YouTube tested it 4,000 times, 1% clicked, and it stopped. The thumbnail was not changed.
+- E1 and E2 (Karthika) closed as **inconclusive (not measured)**: no Instagram Karthika post exists in `docs/posts.csv`.
+
+### 3 improvements
+
+1. **Never leave more than 3 days between Shorts.** Gajendra Ep 1 goes out 30 Nov 06:00; schedule Ep 2 and Ep 3 for about 2 Dec and
+   4 Dec in Studio now, and keep one finished Short in reserve (Tenali-style 30 s moral story) to fill any gap. The 25-29 Nov gap cost
+   roughly the 4K 48-hour views a new Short brings.
+2. **Send the E6 Instagram screenshots on 1 Dec.** The first designed experiment needs Instagram insights (views, follows, profile
+   activity) for Tripurasura Ep 1, Ep 2 and Ep 3. Owner: on 1 Dec open each reel on the phone → View insights, screenshot, send.
+   Without them E6 also closes as "not measured", like E1/E2.
+3. **Repeat the subscribe line on Gajendra Ep 2 and Ep 3 end cards and read subscribers per 1,000 views at 7 days.** It is the only
+   lever that moved subscribers this week (hint, ~3.1 vs ~1.1). Separately, either swap the long-form thumbnail in Studio (big Telugu
+   title on one close face) or make no new long-form: YouTube has stopped showing the current one.
