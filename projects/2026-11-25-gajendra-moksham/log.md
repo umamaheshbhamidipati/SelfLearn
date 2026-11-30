@@ -259,3 +259,9 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
 ## 2026-11-30
 - Ep 1 public on YouTube (oEmbed 200 at 08:04 IST); registered in docs/posts.csv.
 - Ep 1 posted on Instagram + Facebook by the owner by hand (reported 30 Nov); registered, links not given yet.
+- Ep 2 scheduled on YouTube (owner approved 30 Nov): https://youtube.com/shorts/nL5fOFSu6iA, public Thu 3 Dec 2026
+  06:00 (Studio confirmed "December 3, 2026 at 6:00 AM"). Upload file `media/out/ep2-gajendra-yt.mp4` = v2 re-encoded
+  to HEVC 1.55 Mbps, 8.5 MB, 0:41 (encode ran 15:36–15:41 via a systemd timer). Title + description as approved
+  (checked by reading the fields back); AI = Yes; not made for kids; playlists Gajendra Moksham + Devotional Stories;
+  checks: no issues. Gotcha: Escape in the upload dialog closes it (saved as draft); reopen with "Edit draft".
+  Register with `metrics.py post` on 3 Dec.
