@@ -64,6 +64,8 @@ YouTube description: the caption above with the last line replaced by
 Altered or synthetic content: YES. Not made for kids. Playlists: గజేంద్ర మోక్షం | Gajendra Moksham + భక్తి కథలు | Devotional Stories.
 
 ## Ep 2 (post Thu 3 Dec), Instagram + Facebook caption
+APPROVED by the owner 30 Nov ("Ep2 is approved"): v2 cut (`ep2-gajendra.mp4`), caption, YouTube title/description/settings below. YouTube scheduled Thu 3 Dec 06:00 IST.
+
 ఒక్క ఏనుగు పిలుపు… వైకుంఠాన్నే కదిలించింది! 🙏
 
 "నువ్వే దిక్కు" అని గజేంద్రుడు ప్రార్థించగానే, ఆదిశేషుడిపై యోగనిద్రలో ఉన్న శ్రీమహావిష్ణువు కళ్ళు తెరిచాడు. పాదాల చెంత ఉన్న లక్ష్మీదేవికి కూడా చెప్పకుండా, గరుడుని ఎక్కి భక్తుడి కోసం దూసుకొచ్చాడు… పోతన గారి ఆంధ్ర మహాభాగవతం లోని ఘట్టం.
