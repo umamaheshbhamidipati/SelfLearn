@@ -255,3 +255,6 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
   far shots for "who is this" before using them.
 - Re-rendered (23 min): 40.96 s, `media/out/ep2-gajendra.mp4` (16 MB) + phone copy. L7 strip checked: Vishnu clear, smooth.
 - Re-sent ~16:30: Telegram ok, notify-phone (one line), SendUserFile. Nothing uploaded or scheduled.
+
+## 2026-11-30
+- Ep 1 public on YouTube (oEmbed 200 at 08:04 IST); registered in docs/posts.csv.
