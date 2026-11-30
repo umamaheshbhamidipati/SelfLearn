@@ -55,3 +55,5 @@ One lesson (also add to `docs/lessons.md`):
   (so s2 is a slow pull-out, not a pan toward her). Captions Noto Sans Telugu, "సేకరణ" in the last 2 s; the last shot is
   s1's first frame (first vs last frame diff 0.8/255). No branding. Render 5.5 min on the laptop.
 - Preview sent to Telegram (video): "OK, or what to change (voice / music / timing)?". Waiting on owner. 0 credits.
+
+- Owner OK on v1 ("Ok", 30 Nov). Final: `media/out/nachite-v1.mp4`. No posting planned (owner).
