@@ -199,3 +199,16 @@ after the second Meta flag (24 Nov) there is no Meta browser automation, and thi
 3. **Repeat the subscribe line on Gajendra Ep 2 and Ep 3 end cards and read subscribers per 1,000 views at 7 days.** It is the only
    lever that moved subscribers this week (hint, ~3.1 vs ~1.1). Separately, either swap the long-form thumbnail in Studio (big Telugu
    title on one close face) or make no new long-form: YouTube has stopped showing the current one.
+
+## 2026-11-30: YouTube 28-day channel summary (UmaAI Studio, 5–28 Nov)
+Source: YouTube Studio's AI summary, pasted by the owner 30 Nov. Not read from Studio by Claude; not put in
+`metrics.csv` (window totals as of 28 Nov, not 1/3/7/28-day readings, and 29 Nov rows already exist).
+- Channel: views 16,175; engaged views 8,076; watch time 61.5 h; subscribers +57 net; average view duration 25 s;
+  impressions 9,284; CTR 2.3%.
+- Views count replays since 16 Nov; **engaged views (8,076) is the figure comparable with before 16 Nov.**
+- Exact lifetime views to 28 Nov (the 29 Nov check only saw rounded figures): micro-tenali 4,405 (20.0 h, +18 subs);
+  tripurasura-ep2 2,805 (10.1 h, +5); micro-chandra 2,470 (8.7 h, +6); tripurasura-ep1 1,954 (8.4 h, +2);
+  tripurasura-ep3 1,308 (4.4 h, +4).
+- Read: Tenali Rama (a నీతి కథ, not devotional) has the most views and a third of all new subscribers (18 of 57)
+  from one Short. One video, so it's a lead, not a rule. The Tripurasura parts fall 2.8K → 2.0K/1.3K: the
+  series did not carry viewers from one part to the next.
