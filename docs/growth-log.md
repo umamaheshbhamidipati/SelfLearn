@@ -210,5 +210,5 @@ Source: YouTube Studio's AI summary, pasted by the owner 30 Nov. Not read from S
   tripurasura-ep2 2,805 (10.1 h, +5); micro-chandra 2,470 (8.7 h, +6); tripurasura-ep1 1,954 (8.4 h, +2);
   tripurasura-ep3 1,308 (4.4 h, +4).
 - Read: Tenali Rama (a నీతి కథ, not devotional) has the most views and a third of all new subscribers (18 of 57)
-  from one Short. One video, so it's a lead, not a rule. The Tripurasura parts fall 2.8K → 2.0K/1.3K: the
-  series did not carry viewers from one part to the next.
+  from one Short. One video, so it's a lead, not a rule. Tripurasura parts: Ep 1 2.0K, Ep 2 2.8K, Ep 3 1.3K (Ep 3 only 4 days old):
+  no sign yet that a series carries viewers from one part to the next.
