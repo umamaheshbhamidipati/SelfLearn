@@ -258,3 +258,4 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
 
 ## 2026-11-30
 - Ep 1 public on YouTube (oEmbed 200 at 08:04 IST); registered in docs/posts.csv.
+- Ep 1 posted on Instagram + Facebook by the owner by hand (reported 30 Nov); registered, links not given yet.
