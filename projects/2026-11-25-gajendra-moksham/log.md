@@ -265,3 +265,8 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
   (checked by reading the fields back); AI = Yes; not made for kids; playlists Gajendra Moksham + Devotional Stories;
   checks: no issues. Gotcha: Escape in the upload dialog closes it (saved as draft); reopen with "Edit draft".
   Register with `metrics.py post` on 3 Dec.
+
+## 2026-12-03: Ep 2 public on YouTube
+- Went public at 06:00 IST as scheduled (owner confirmed; oEmbed 200): https://youtube.com/shorts/nL5fOFSu6iA. Registered in `docs/posts.csv`.
+- Instagram + Facebook: the owner posts by hand today. Register both when the links arrive.
+- Readings due: 1d on 4 Dec, 3d on 6 Dec, 7d on 10 Dec.
