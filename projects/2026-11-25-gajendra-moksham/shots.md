@@ -68,3 +68,30 @@ silk dhoti and sash, celestial jewellery with floating pieces, calm eyes."
 | 2-09 | E2 card | End card: భాగం 2 · తర్వాతి భాగం: మోక్షం | Z 0 | reuse s2-07 | as 1-09 |
 
 Veo budget: Ep 1 100 + Ep 2 100 = 200 (cap). Seedance 1-01 only, 30.
+
+## Ep 3 మోక్షం (DRAFT 3 Dec; shot list + cap waiting for the owner's OK: `docs/weekly/2026-12-03.md`)
+Cap asked: **Flow Veo 3.1 Lite 720p 60 credits**, Higgsfield 0, stills 0. Same blocks as above (colour line,
+SET Ep 1 lake, GAJENDRA, CROCODILE, GARUDA, VISHNU). New blocks:
+
+**GANDHARVA HUHU (new):** "a divinely handsome young celestial musician (about 25), flawless luminous soft-peach skin, long
+dark wavy hair, a slim crown of woven light and crystal, pale-gold silk dhoti and a sky-blue sash, celestial jewellery
+with small floating pieces, both hands empty, palms joined; NOT a crocodile, no scales, no tail."
+**INDRADYUMNA (new):** "a young South Indian king of about 30 in deep meditation, eyes closed, dark matted locks tied on
+top of his head, short dark beard (no grey hair), simple saffron cloth, no jewellery, seated
+cross-legged on a rock in green misty Malaya hills; no crown, no other people."
+Motion prompts: NO deity names; every prompt ends "Sound: ... No music, no speech."; "exactly ONE video, x1, Veo 3.1 Lite, 9:16 (10 credits)".
+
+| # | Line | Shot | Type / budget | Still(s) | Must be true |
+|---|---|---|---|---|---|
+| 3-01 | E3 L1 | HOOK: the glowing chakra streaks down from the sky toward the lake, a light trail; Gajendra small in the water | V 10 (fallback Z) | s3-01 | ONE disc, upright full circle (coin on edge), white-gold light, NO sparks/fireworks; Gajendra = ref, chest-deep; lake + lotuses |
+| 3-02 | E3 L2 | The Lord on the shore (Garuda behind, wings folded) reaching out; Gajendra rising out of the water toward him | Z 0 | s3-02 | Vishnu = vishnu_C (2-up), four arms attached; Garuda = eagle head; elephant = ref; Vishnu standing on the ground, not floating |
+| 3-03 | E3 L3 | Release: a burst of soft golden light at the hind leg, the leg lifts free, the crocodile's dark shape sinks back | V 20 | s3-03 | ONE elephant, 4 legs, 1 trunk, 2 tusks; crocodile only a dark shape, jaws NOT on the leg at the end; NO blood, no wound; light white-gold, not orange |
+| 3-04 | E3 L4 | The crocodile on the water's edge wrapped in golden light dissolves into glowing particles (no person in the clip); crossfade into s3-04_b | V 20 (fallback: crossfade s3-04_a → s3-04_b) | s3-04_a, s3-04_b | crocodile = croc_A at the start; particles rise, no human face appears inside Veo; s3-04_b = Huhu standing in light on the water |
+| 3-05 | E3 L5 | Huhu, palms joined, bows toward a glowing figure (the Lord, from behind) | Z 0 | s3-05 | Huhu = block above: young, handsome, empty hands, palms joined; no scales; the Lord seen from behind: blue skin, crown, four arms |
+| 3-06 | E3 L6 | King Indradyumna meditating in the green hills, a faint elephant shape in the mist behind | Z 0 | s3-06 | young (no grey hair, no wrinkles); eyes closed; one person only; no sage shown |
+| 3-07 | E3 L7 | The Lord's right hand rests on Gajendra's forehead plate; soft light spreads from it; the elephant closes his eyes | V 10 (fallback Z) | s3-07 | hand = blue skin, flat on the forehead (no gripping); gold plate + bells as ref; one trunk, two tusks; light soft, no flare |
+| 3-08 | E3 L8 | Flower petals falling over the lake; Garuda carrying the Lord rises into a golden sky, a glowing elephant-shaped light rising with them | Z 0 | s3-08 | Garuda eagle head; Lord recognisable from the FRONT (blue skin, crown: lesson 28 Nov, no rider from behind); the elephant light is translucent, not a 2nd four-armed figure |
+| 3-09 | E3 L9 | The Lord close-up, right hand raised in blessing, gentle smile | Z 0 | s3-09 | vishnu_C face (2-up); four arms, one in abhaya; no text |
+| 3-10 | E3 card | End card: గజేంద్ర మోక్షం / భాగం 3: మోక్షం / UmaAI Studio | Z 0 | reuse s3-09 | Noto Serif Telugu, shaped, not clipped; test-render first |
+
+Veo budget: 10 + 20 + 20 + 10 = **60** (cap). Every V shot has a 0-credit fallback, so the cap is never exceeded.

@@ -19,3 +19,15 @@ L1 hook (1-01) → L2 Trikuta (1-02) → L3 the herd plays (1-03) → L4 the gri
 ## Ep 2 శరణు: call and answer (two places cut against each other: the lake and Vaikuntha)
 L1 hook beam (2-01) → L2-L3 the prayer (2-02) → L4 Vaikuntha (2-03) → L5 he rises (2-04) → L6 Garuda (2-05)
 → L7 flight (2-06) → L8 the chakra lights (2-07) → L9 it flies (2-08) → card.
+
+## Ep 3 మోక్షం (DRAFT 3 Dec, waiting for the owner's OK): strike → release → two curses end → flowers → belief
+Narration: `narration-ep3.txt` (9 lines, est. ~40 s at 1.08x like Ep 2). Sources: `research.md` (Ep 3 check, SB 8.3.33-8.4.13).
+L1 the chakra streaks down (3-01) → L2 the Lord pulls them out (3-02) → L3 the grip breaks (3-03) → L4 the crocodile
+dissolves in light (3-04) → L5 Huhu the Gandharva bows (3-05) → L6 King Indradyumna (3-06) → L7 the Lord's touch (3-07)
+→ L8 flower rain, rising to Vaikuntha (3-08) → L9 blessing + belief line (3-09) → card (3-10).
+
+Owner decisions (proposed):
+1. **Gajendra's liberated form.** 8.4.6: he gets a four-armed form like the Lord's. Recommend showing it as a glowing
+   light shaped like the elephant rising with Garuda (a second four-armed blue figure would read as two Vishnus).
+2. **L6 Indradyumna** kept (shown as a young king in meditation; the sage Agastya is NOT shown: no elderly figures).
+3. **Post Mon 7 Dec 06:00** on YouTube, same as Ep 1's slot.

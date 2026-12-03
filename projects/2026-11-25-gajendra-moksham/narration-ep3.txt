@@ -1,0 +1,20 @@
+ఆ సుదర్శన చక్రం… మెరుపులా సరస్సు వైపు దూసుకొచ్చింది!
+శ్రీహరి గరుడుని దిగి… ఏనుగునీ, మొసలినీ నీటిలోంచి బయటకు లాగాడు.
+చక్రం వెలుగు మొసలి పట్టును తెంచేసింది. గజేంద్రుడు విడుదలయ్యాడు!
+ఆ మొసలి నిజానికి… హూహూ అనే గంధర్వుడు. దేవల మహర్షి శాపంతో మొసలయ్యాడు.
+శాపం తీరి, మళ్ళీ అందమైన గంధర్వుడై… స్వామికి నమస్కరించి తన లోకానికి వెళ్ళాడు.
+గజేంద్రుడు పూర్వజన్మలో… ఇంద్రద్యుమ్న మహారాజు. అగస్త్య మహర్షి శాపంతో ఏనుగయ్యాడు.
+స్వామి స్పర్శతో… ఆ శాపబంధం కూడా తెగిపోయింది.
+దేవతలు పూలవాన కురిపించారు. గజేంద్రుడు స్వామితో కలిసి వైకుంఠం చేరాడు.
+ఆపదలో మనసారా పిలిస్తే… ఆయన తప్పక వస్తాడని భక్తుల నమ్మకం. గజేంద్ర మోక్షం… సమాప్తం.
+
+# DRAFT 3 Dec, waiting for the owner's OK. Lines 1-9 are read by the build script. Source: SB 8.3.33, 8.4.1-13 (vedabase, read 3 Dec).
+# L1 That Sudarshana chakra… streaked toward the lake like lightning! (continues Ep 2's cliffhanger)
+# L2 Sri Hari got down from Garuda… and pulled both the elephant and the crocodile out of the water. (8.3.33)
+# L3 The chakra's light broke the crocodile's grip. Gajendra was free! (8.3.33 says the disc cut the crocodile's mouth: told without gore)
+# L4 That crocodile was really… a Gandharva named Huhu, turned into a crocodile by the sage Devala's curse. (8.4.3-4; the reason for the curse is not in these verses: not told)
+# L5 The curse ended; a beautiful Gandharva again… he bowed to the Lord and went back to his world. (8.4.3-5)
+# L6 In his past life Gajendra was… King Indradyumna; the sage Agastya's curse made him an elephant. (8.4.7-10)
+# L7 At the Lord's touch… that curse's bond broke too. (8.4.6: freed "by the Lord's touch")
+# L8 The gods showered flowers. Gajendra reached Vaikuntha together with the Lord. (8.4.1, 8.4.13)
+# L9 Devotees believe that if you call him with all your heart in trouble… he will surely come. Gajendra Moksham… the end. (belief framing, as research.md requires)

@@ -270,3 +270,13 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
 - Went public at 06:00 IST as scheduled (owner confirmed; oEmbed 200): https://youtube.com/shorts/nL5fOFSu6iA. Registered in `docs/posts.csv`.
 - Instagram + Facebook: posted by the owner by hand 3 Dec, registered: https://www.instagram.com/reel/DgeHivVC91I/ · https://www.facebook.com/share/r/1CzeX1ZRyg/
 - Readings due: 1d on 4 Dec, 3d on 6 Dec, 7d on 10 Dec.
+
+## 2026-12-03 ~08:45: Ep 3 మోక్షం planned (side session; owner lifted the credit pause for Ep 3 only)
+- Story checked: SB 8.2.30, 8.3.32-33, 8.4.1-13 (vedabase; `research.md`). Pothana not fetched; nothing credited to him.
+- Draft narration `narration-ep3.txt` (9 lines), plan in `script.md`, shot table 3-01..3-10 in `shots.md`, approval sheet
+  `docs/weekly/2026-12-03.md`: Veo 3.1 Lite cap **60** (3-01 10, 3-03 20, 3-04 20, 3-07 10), Higgsfield 0, stills 0.
+- Sent to the owner via notify-phone ~08:45 (plus a stray "--help" message by mistake: notify-phone sends any argument).
+- **WAITING** for the owner's "Approve" of the shot list + 60 cap + 3 decisions. No stills, no clips, no TTS yet.
+NEXT after OK: stills s3-01..s3-09 (Nano Banana, 0 credits) → one contact sheet → read the Flow balance → 4 clips (one
+Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `build.sh 3` (add the Ep 3 map; card
+"గజేంద్ర మోక్షం / భాగం 3: మోక్షం") after 15:35 on market days → preflight → video + post text to the owner.

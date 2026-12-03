@@ -22,3 +22,15 @@ Source read: Srimad Bhagavatam 8.2-8.4 (vedabase.io, Prabhupada translation). Po
 | Vishnu leaves without a word to Lakshmi | NOT in the Sanskrit; Pothana's telling (famous poem, text not verified) | Ep 2 L6, narrated as "పోతన గారు చెప్పినట్లు" |
 
 Belief framing: Ep 3's "whoever remembers this story..." phalashruti (8.4.15-25) must be narrated as belief.
+
+## Ep 3 check (3 Dec 2026): SB 8.2.30, 8.3.32-33, 8.4.1-13 read on vedabase.io (Prabhupada translation)
+| Fact | Verse | Used in |
+|---|---|---|
+| In the water the elephant's strength drained while the crocodile grew stronger | 8.2.30 (now CHECKED) | Ep 1 L7 |
+| The Lord gets down from Garuda, pulls BOTH elephant and crocodile out of the water, then cuts the crocodile's mouth with the disc | 8.3.33 | Ep 3 L2-L3 (no gore: "broke the grip") |
+| Brahma, Shiva, sages and Gandharvas shower flowers on the Lord and Gajendra; drums, Gandharvas sing | 8.4.1-2 | Ep 3 L8 |
+| Crocodile = Gandharva Huhu, cursed by Devala; regains a beautiful Gandharva form, bows, circles the Lord, returns to Gandharvaloka | 8.4.3-5 | Ep 3 L4-L5 (why Devala cursed him: not in these verses, not told) |
+| Freed by the Lord's touch, Gajendra gets sarupya-mukti: a form like the Lord's, yellow garments, four hands | 8.4.6 | Ep 3 L7; shown as light rising, not a 2nd four-armed figure (owner decision) |
+| Gajendra was King Indradyumna of Pandya (Dravida), a Vaishnava, silent in worship in the Malaya hills; Agastya, not received, cursed him to an elephant body; he still remembered how to pray | 8.4.7-12 | Ep 3 L6 |
+| The Lord returns to his abode on Garuda and takes Gajendra with him | 8.4.13 | Ep 3 L8 |
+Pothana's Telugu telling still NOT fetched; nothing in Ep 3 is credited to Pothana.
