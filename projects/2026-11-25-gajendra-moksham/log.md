@@ -268,5 +268,5 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
 
 ## 2026-12-03: Ep 2 public on YouTube
 - Went public at 06:00 IST as scheduled (owner confirmed; oEmbed 200): https://youtube.com/shorts/nL5fOFSu6iA. Registered in `docs/posts.csv`.
-- Instagram + Facebook: the owner posts by hand today. Register both when the links arrive.
+- Instagram + Facebook: posted by the owner by hand 3 Dec, registered: https://www.instagram.com/reel/DgeHivVC91I/ · https://www.facebook.com/share/r/1CzeX1ZRyg/
 - Readings due: 1d on 4 Dec, 3d on 6 Dec, 7d on 10 Dec.
