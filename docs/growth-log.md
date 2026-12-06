@@ -212,3 +212,51 @@ Source: YouTube Studio's AI summary, pasted by the owner 30 Nov. Not read from S
 - Read: Tenali Rama (a నీతి కథ, not devotional) has the most views and a third of all new subscribers (18 of 57)
   from one Short. One video, so it's a lead, not a rule. Tripurasura parts: Ep 1 2.0K, Ep 2 2.8K, Ep 3 1.3K (Ep 3 only 4 days old):
   no sign yet that a series carries viewers from one part to the next.
+
+## 2026-12-06 (weekly growth check, scheduled, about 10:05 IST)
+
+YouTube Studio read in Chrome (read-only; Studio lags ~2 days). **Instagram and Facebook not read** (no Meta browser
+automation after the 24 Nov checkpoint; no owner present). 15 rows added to `docs/metrics.csv`: Gajendra Ep 1 (6d) and
+Ep 2 (3d) with full overview figures, plus late views-only readings for the 13 older Shorts from the Studio content list.
+The Diwali Lakshmi "After 7 days" table was already filled on 22 Nov.
+
+| UmaAI Studio (YouTube) | 2026-12-06 | Change since 2026-11-29 |
+|---|---|---|
+| Total subscribers | **57** | 57 → **+0** |
+| Views, last 28 days (7 Nov–4 Dec) | 16.1K | 16.1K (window moved; flat) |
+| Watch time, last 28 days | 61.8 h | 61.5 h |
+| Subscribers, last 28 days | +51 | +56 |
+| 48-hour views | 28 | 46 |
+| Traffic, 28 days | Suggested 71%, browse 18%, external 4% | same |
+| Audience | 7.4K monthly; 99% new viewers; male 25–34 | same |
+| Channel page | Diya avatar and banner show | same |
+
+| Post | Age | Views | Stayed / swiped | Subs | Likes | Other |
+|---|---|---|---|---|---|---|
+| Gajendra Ep 1 | 6d | **202** | 55.6% / 44.4% | +1 | 6 | 0.6 watch h; 48h views 2, all from search, Shorts feed 0 |
+| Gajendra Ep 2 | 3d | **34** | 38.7% / 61.3% | 0 | 1 | 38% viewed; 48h: Shorts feed 18, search 3 |
+| Tripurasura Ep 1 / 2 / 3 (for comparison) | 15d / 14d / 12d | 1,959 / 2,818 / 1,311 | 63.7 / 57.1 / 49.0% stayed (29 Nov) | 2 / 5 / 4 (29 Nov) | | |
+| Other lifetime views (6 Dec) | | Tenali 4,412 · Chandra 2,477 · Karthika 1,272 · SM Ep 3 1,187 · Diwali Lakshmi 288 · Happy Diwali 138 · SM Ep 4 124 · SM Ep 2 104 · Lion 35 · SM Ep 1 13 | | | | |
+
+- **Gajendra did not get a Shorts-feed test.** Ep 1 has a normal stayed rate (55.6%, between Tripurasura Ep 2 and Ep 3) but
+  only 202 views, about a tenth of each Tripurasura part; its 48-hour views are 2 and the feed sends it none. Ep 2 is at 34 views
+  after 3 days with a weak 38.7% stayed. The older Shorts barely moved (all within a few views of 28 Nov). Subscribers stopped
+  at 57. Cause not known; candidates: the 25-29 Nov gap after a run of daily posts, the first-frame/hook of Ep 1, or the Shorts
+  feed simply not testing it. One series, so a warning, not a rule.
+- **E6 closed as inconclusive (not measured):** no Instagram readings exist for Tripurasura Ep 1-3. Same fate as E1/E2: three
+  experiments in a row unjudged because the pre-set metric was Instagram-only.
+- Gajendra Ep 3 was still waiting for the owner's shot-list OK (sent 3 Dec); no upload since 3 Dec.
+
+### 3 improvements
+
+1. **Judge the next experiments on YouTube, where Claude can read the numbers.** Every Instagram-metric experiment (E1, E2, E6)
+   ended "not measured". For the next one, set the success metric on YouTube Studio figures (stayed %, subscribers per 1,000
+   views at 7 days), or the owner commits to phone screenshots on the exact day-7 date written in the row.
+2. **Fix the first 2 seconds of Gajendra Ep 3 before generating it, and post it within 2-3 days of approval.** Ep 2 lost 61%
+   of viewers at the swipe, against 36-51% on Tripurasura. Open Ep 3 on the strongest moving image (Vishnu's chakra striking
+   the crocodile, or Garuda diving) with the big Telugu line on frame 1, not a calm establishing shot; run the `publish.md` hook
+   check on it.
+3. **Use what already works between Gajendra parts: a Tenali-style నీతి కథ Short.** Tenali (4,412 views, ~18 of 57
+   subscribers) is still the channel's best video and Lion is the only other నీతి కథ (35 views; posted the same day as SM Ep 3).
+   Plan one more 30 s moral story as the reserve Short, so a stalled series does not stall the channel; read it against Tenali
+   at 7 days before calling it a pattern.
