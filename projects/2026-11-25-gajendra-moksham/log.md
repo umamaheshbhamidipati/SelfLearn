@@ -301,3 +301,17 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 
 ## 2026-12-08 12:25: Ep 3 stills APPROVED
 - Owner in this side session (quoted): "Stills OK". Starting the 4 Veo clips (cap 60): read the balance first.
+
+## 2026-12-08 12:26-12:38: Ep 3 clips (Veo 3.1 Lite, 720p, 8 s, Frames = start image, x1): **50 of the 60 cap**
+- Flow balance **100 before** (12:26), **50 after** (12:38). 5 generations x 10 credits. 10 credits of the cap left unused.
+- Download: the row's Download icon saves the 720p mp4 straight to ~/Downloads (~20-40 s). Flow mode: settings chip →
+  Video → **Frames** (not Ingredients), then Start → picker → Add to prompt. Clicking a filled Start slot clears it.
+| Clip | Start | Try | Verdict |
+|---|---|---|---|
+| 3-01.mp4 | s3-01_b | 1 (10) | PASS, use **3.0-8.0 s** (disc tilts to an ellipse ~2 s, then a full circle growing; trunk up, splash) |
+| 3-03_a.mp4 | s3-03_a | 1 (10) | PASS: light burst at 1 s, leg pulls free, steps forward, trunk up; no blood; 4 legs, 2 tusks |
+| 3-04_a.mp4 | s3-04_a | 1 (10) | **FAIL**: the "column of light" reads as FLAMES on the crocodile; body never dissolves |
+| 3-04_b.mp4 | s3-04_a | 2 (10) | PASS, use **0-6.5 s** then crossfade to s3-04_b still (silver stardust, fades to mist; a faint ghost returns after 6.5 s) |
+| 3-07.mp4 | s3-07_a | 1 (10) | PASS, best 0-5 s (light from palm 0-3 s); one hand, same shape; 2 tusks; eye stays open |
+- Lesson: "golden particles rising into a column of light" on an animal = fire. Use "cool white-silver sparkles like
+  stardust … fades transparent … No fire, no flames, no smoke, no burning" (prompt in motion-prompts.md).
