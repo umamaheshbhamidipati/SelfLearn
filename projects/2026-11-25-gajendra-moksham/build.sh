@@ -6,7 +6,7 @@
 # Run OUTSIDE 09:00-15:35: bash projects/2026-11-25-gajendra-moksham/build.sh 1   (or 2; SEGCHECK=1 = timings only)
 set -euo pipefail
 cd "$(dirname "$0")/../.."
-EP=${1:?episode 1 or 2}
+EP=${1:?episode 1, 2 or 3}
 R=projects/2026-11-25-gajendra-moksham; P=$R/media/ep$EP; AD=$P/audio-draft; TEMPO=${TEMPO:-1.08}; A=$P/audio-t$TEMPO; O=$R/media/out
 S=$R/media/stills; K=$R/media/clips
 T=$(mktemp -d); mkdir -p "$O" "$A"; GAP=${GAP:-0.25}; LEAD=0.15; CARD=${CARD:-2.0}; N=9
@@ -47,6 +47,24 @@ if [ "$EP" = 1 ]; then
   fit "$K/1-06.mp4" 0 4.0 "${s[6]}" s1-06_a                    # L6 sun and moon: a thousand years
   fit "$K/1-07.mp4" 2.0 5.9 "${s[7]}" s1-07_a                  # L7 weaker: the eye
   push s1-08_a "$(add "$(add "${s[8]}" "${s[9]}")" $CARD)" 0.0004   # L8-L9 trunk to the sky + end card (free zoom)
+elif [ "$EP" = 3 ]; then
+  # usable ranges from the 8 Dec clip review (log.md). Last episode: no "next" line on the card.
+  BED=$K/3-04_b.mp4; TITLE="గజేంద్ర మోక్షం"; SUB="భాగం 3: మోక్షం"; NEXT=""; F=$O/ep3-gajendra
+  xf(){ # clipfile start usable slot still -> clip, then a 0.8 s crossfade into a slow push on the still (total = slot)
+    local u=$3; lt "$(sub "$4" 1.5)" "$u" && u=$(sub "$4" 1.5)
+    clip "$1" "$2" "$u"; push "$5" "$(add "$(sub "$4" "$u")" 0.8)" 0.0004
+    local n; n=$(cat "$T/n"); local a b; a=$(printf '%s/a%02d.mkv' "$T" $((n-1))); b=$(printf '%s/a%02d.mkv' "$T" $n)
+    ffmpeg -v error -y -i "$a" -i "$b" -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.8:offset=$(sub "$u" 0.8)[v];[0:a][1:a]acrossfade=d=0.8[a]" \
+      -map "[v]" -map "[a]" $ENC "$T/xf.mkv"; mv "$T/xf.mkv" "$a"; rm "$b"; echo $((n-1)) > "$T/n"; }
+  hold "$K/3-01.mp4" 3.0 4.9 "$(add $LEAD "${s[1]}")"          # L1 hook: the disc streaks down (full circle from 3 s)
+  push s3-02_a "${s[2]}" 0.0004                                # L2 the Lord on the shore, Garuda, Gajendra (free zoom)
+  hold "$K/3-03_a.mp4" 0 7.9 "${s[3]}"                         # L3 light burst, the leg pulls free
+  xf "$K/3-04_b.mp4" 2.0 4.5 "${s[4]}" s3-04_b                 # L4 crocodile → stardust → crossfade to Huhu
+  push s3-05_a "${s[5]}" 0.0005                                # L5 Huhu bows (free zoom)
+  push s3-06_a "${s[6]}" 0.0005                                # L6 young Indradyumna (free zoom)
+  hold "$K/3-07.mp4" 0 5.0 "${s[7]}"                           # L7 the hand, light from the palm
+  push s3-08_a "${s[8]}" 0.0004                                # L8 flower rain, rising (free zoom)
+  push s3-09_a "$(add "${s[9]}" $CARD)" 0.0004                 # L9 blessing + end card (free zoom)
 else
   BED=$K/2-06.mp4; TITLE="గజేంద్ర మోక్షం"; SUB="భాగం 2: శరణు"; NEXT="చివరి భాగం త్వరలో"; F=$O/ep2-gajendra
   fit "$K/2-01.mp4" 1.5 6.4 "$(add $LEAD "${s[1]}")" s2-01_b   # L1 hook: beam onto the trunk

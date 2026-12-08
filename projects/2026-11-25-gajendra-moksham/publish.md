@@ -84,3 +84,25 @@ YouTube title: గజేంద్ర మోక్షం 2: శరణు | Gajend
 YouTube description: the caption above with the last line replaced by
 #shorts #GajendraMoksham #LordVishnu #Garuda #SudarshanaChakra #TeluguDevotional #Pothana #Bhagavatam #TeluguBhakti #AIvideo
 Altered or synthetic content: YES. Not made for kids. Playlists: as Ep 1.
+
+## Ep 3 (DRAFT 8 Dec, NOT approved yet), Instagram + Facebook caption
+Pothana was not checked for Ep 3, so the source line names the Bhagavatam 8th canto, not Pothana.
+
+పిలిచిన భక్తుడి కోసం… స్వామి స్వయంగా దిగి వచ్చాడు! 🙏
+
+సుదర్శన చక్రం మొసలి పట్టును తెంచింది. ఆ మొసలి శాపం తీరి హూహూ అనే గంధర్వుడయ్యాడు. గజేంద్రుడు పూర్వజన్మలో ఇంద్రద్యుమ్న మహారాజు; స్వామి స్పర్శతో అతని శాపమూ తీరింది. శ్రీమద్భాగవతం అష్టమ స్కంధంలోని ఘట్టం.
+
+గజేంద్ర మోక్షం, భాగం 3: మోక్షం (చివరి భాగం). మొదటి రెండు భాగాలు మా ప్రొఫైల్‌లో. 🪔
+
+🔖 సేవ్ చేసుకోండి, కుటుంబంతో షేర్ చేయండి.
+
+Gajendra Moksham, Part 3 (final): Release. The Sudarshana chakra breaks the crocodile's grip and Vishnu himself pulls Gajendra from the lake. The crocodile was Huhu, a Gandharva cursed by the sage Devala; freed, he bows and returns home. Gajendra was once King Indradyumna, cursed by the sage Agastya; at the Lord's touch that curse ends too, and he goes with the Lord to Vaikuntha. From the Srimad Bhagavatam, 8th canto.
+
+Made with AI (Google Flow / Veo, Nano Banana); AI narration (Gemini TTS). No music.
+
+#GajendraMoksham #LordVishnu #TeluguDevotional #Bhagavatam #AIvideo
+
+YouTube title: గజేంద్ర మోక్షం 3: మోక్షం | Gajendra Moksham #shorts
+YouTube description: the caption above with the last line replaced by
+#shorts #GajendraMoksham #LordVishnu #SudarshanaChakra #TeluguDevotional #Bhagavatam #TeluguBhakti #AIvideo
+Altered or synthetic content: YES. Not made for kids. Playlists: as Eps 1-2. Post date: ASK the owner (7 Dec passed).
