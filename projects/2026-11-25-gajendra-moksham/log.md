@@ -285,3 +285,16 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 - Owner (relayed by the main session, quoted): "Yes" to "Approve the Ep 3 shot list and the 60-credit Flow cap?".
   Cap: Veo 3.1 Lite 60 (3-01 10, 3-03 20, 3-04 20, 3-07 10), Higgsfield 0, stills 0. Narration text not separately
   confirmed: it goes to the owner word for word with the cut. Post date (7 Dec passed) asked again with the post text.
+
+## 2026-12-08 09:20-09:45: Ep 3 stills (0 credits; Nano Banana 2.1, 9:16, x1, High) + Flow balance
+- **Flow balance 09:20 Tue 8 Dec: 100 credits, "Resets Dec 15 at 3:47 PM".** Cap for Ep 3: 60.
+- Flow has a new "What's new" popup (Get started closes it) and a Characters tab; the ingredient flow is unchanged.
+  Downloads now come back as PNG (768x1376) despite the .jpg name: convert with ffmpeg.
+- Refs: gajendra_B ("Elephant standing by lot…", newer), croc_A ("Crocodile in lotus lake"), vishnu_C.jpg,
+  s2-07 scene ("Four-armed god riding e…": Vishnu on eagle-headed Garuda over the lake) for s3-02/s3-08,
+  s3-04_b ("Celestial musician stand…") as the Huhu ref for s3-05.
+- Chosen: s3-01_b, s3-02_a, s3-03_a, s3-04_a, s3-04_b, s3-05_a, s3-06_a, s3-07_a, s3-08_a, s3-09_a; all color_check OK.
+  s3-01_a rejected (disc read as a missile). Notes: s3-03 lifts a FRONT leg and has no light burst (clip adds it);
+  s3-04_a has no glow (clip adds it). Garuda eagle head checked in s3-02 at crop.
+- Sheet `media/stills/contact-sheet-ep3.jpg` sent ~09:45 (Telegram sendPhoto 200 + SendUserFile). Motion prompts in
+  `motion-prompts.md`. **WAITING for the owner's stills OK** before any clip.
