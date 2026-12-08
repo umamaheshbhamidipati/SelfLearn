@@ -320,3 +320,11 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 - Lines 3.5-6.8 s; with TEMPO 1.08 + GAP 0.25 + card 2.0 the cut is **47.7 s** (longer than the ~40 s estimate).
 - `build.sh 3` map added (BED = 3-04_b's calm water; L4 = 3-04_b 2.0 s on, crossfade 0.8 s into s3-04_b). Draft post
   text in `publish.md` (NOT approved). Build waits in a background job until 15:36 IST (market hours).
+
+## 2026-12-08 15:36-16:02: Ep 3 cut built + preflight PASS, sent for approval
+- `build.sh 3` 15:36-15:59: ep3-gajendra.mp4 (1080x1920, 47.74 s, -16.3 LUFS, peak -2.9 dBFS), phone copy 7.8 MB.
+- Preflight PASS: 24-frame sheet in order (chakra → shore → release → stardust → Huhu → bows → Indradyumna → hand →
+  flower rain → blessing + card); captions on; end card "గజేంద్ర మోక్షం / భాగం 3: మోక్షం"; Flow AI watermark visible;
+  color_check OK.
+- Sent ~16:02: Telegram sendVideo (200) + the draft post text (notify-phone) + SendUserFile. **WAITING** for the owner's
+  word-for-word OK of video + IG/FB caption + YouTube title/description, and the post date. Nothing scheduled.
