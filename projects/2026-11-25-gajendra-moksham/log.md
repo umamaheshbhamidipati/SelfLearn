@@ -298,3 +298,6 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
   s3-04_a has no glow (clip adds it). Garuda eagle head checked in s3-02 at crop.
 - Sheet `media/stills/contact-sheet-ep3.jpg` sent ~09:45 (Telegram sendPhoto 200 + SendUserFile). Motion prompts in
   `motion-prompts.md`. **WAITING for the owner's stills OK** before any clip.
+
+## 2026-12-08 12:25: Ep 3 stills APPROVED
+- Owner in this side session (quoted): "Stills OK". Starting the 4 Veo clips (cap 60): read the balance first.
