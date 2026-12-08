@@ -315,3 +315,8 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 | 3-07.mp4 | s3-07_a | 1 (10) | PASS, best 0-5 s (light from palm 0-3 s); one hand, same shape; 2 tusks; eye stays open |
 - Lesson: "golden particles rising into a column of light" on an animal = fire. Use "cool white-silver sparkles like
   stardust … fades transparent … No fire, no flames, no smoke, no burning" (prompt in motion-prompts.md).
+
+## 2026-12-08 ~12:40: Ep 3 TTS done (Achird, 9 requests, 25 s apart), build queued for 15:36
+- Lines 3.5-6.8 s; with TEMPO 1.08 + GAP 0.25 + card 2.0 the cut is **47.7 s** (longer than the ~40 s estimate).
+- `build.sh 3` map added (BED = 3-04_b's calm water; L4 = 3-04_b 2.0 s on, crossfade 0.8 s into s3-04_b). Draft post
+  text in `publish.md` (NOT approved). Build waits in a background job until 15:36 IST (market hours).
