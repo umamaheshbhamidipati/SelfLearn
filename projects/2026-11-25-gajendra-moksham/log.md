@@ -280,3 +280,8 @@ NEXT: owner's word-for-word OK of the Ep 2 text (post Thu 3 Dec); then the main 
 NEXT after OK: stills s3-01..s3-09 (Nano Banana, 0 credits) → one contact sheet → read the Flow balance → 4 clips (one
 Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `build.sh 3` (add the Ep 3 map; card
 "గజేంద్ర మోక్షం / భాగం 3: మోక్షం") after 15:35 on market days → preflight → video + post text to the owner.
+
+## 2026-12-08 09:07: Ep 3 shot list + 60 cap APPROVED
+- Owner (relayed by the main session, quoted): "Yes" to "Approve the Ep 3 shot list and the 60-credit Flow cap?".
+  Cap: Veo 3.1 Lite 60 (3-01 10, 3-03 20, 3-04 20, 3-07 10), Higgsfield 0, stills 0. Narration text not separately
+  confirmed: it goes to the owner word for word with the cut. Post date (7 Dec passed) asked again with the post text.

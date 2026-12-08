@@ -69,7 +69,7 @@ silk dhoti and sash, celestial jewellery with floating pieces, calm eyes."
 
 Veo budget: Ep 1 100 + Ep 2 100 = 200 (cap). Seedance 1-01 only, 30.
 
-## Ep 3 మోక్షం (DRAFT 3 Dec; shot list + cap waiting for the owner's OK: `docs/weekly/2026-12-03.md`)
+## Ep 3 మోక్షం (shot list + cap APPROVED by the owner 8 Dec, "Yes": `docs/weekly/2026-12-03.md`)
 Cap asked: **Flow Veo 3.1 Lite 720p 60 credits**, Higgsfield 0, stills 0. Same blocks as above (colour line,
 SET Ep 1 lake, GAJENDRA, CROCODILE, GARUDA, VISHNU). New blocks:
 
