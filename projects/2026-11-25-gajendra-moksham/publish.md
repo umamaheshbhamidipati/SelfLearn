@@ -85,7 +85,8 @@ YouTube description: the caption above with the last line replaced by
 #shorts #GajendraMoksham #LordVishnu #Garuda #SudarshanaChakra #TeluguDevotional #Pothana #Bhagavatam #TeluguBhakti #AIvideo
 Altered or synthetic content: YES. Not made for kids. Playlists: as Ep 1.
 
-## Ep 3 (DRAFT 8 Dec, NOT approved yet), Instagram + Facebook caption
+## Ep 3, Instagram + Facebook caption
+APPROVED by the owner 10 Dec (relayed by the main session, quoted: "Approved Thrusday 6:00pm"): video `ep3-gajendra.mp4` + this text as sent. YouTube: Thu 10 Dec 2026 18:00 IST (6 PM, not the usual 06:00).
 Pothana was not checked for Ep 3, so the source line names the Bhagavatam 8th canto, not Pothana.
 
 పిలిచిన భక్తుడి కోసం… స్వామి స్వయంగా దిగి వచ్చాడు! 🙏
@@ -105,4 +106,4 @@ Made with AI (Google Flow / Veo, Nano Banana); AI narration (Gemini TTS). No mus
 YouTube title: గజేంద్ర మోక్షం 3: మోక్షం | Gajendra Moksham #shorts
 YouTube description: the caption above with the last line replaced by
 #shorts #GajendraMoksham #LordVishnu #SudarshanaChakra #TeluguDevotional #Bhagavatam #TeluguBhakti #AIvideo
-Altered or synthetic content: YES. Not made for kids. Playlists: as Eps 1-2. Post date: ASK the owner (7 Dec passed).
+Altered or synthetic content: YES. Not made for kids. Playlists: as Eps 1-2. Post date: Thu 10 Dec 18:00 IST.

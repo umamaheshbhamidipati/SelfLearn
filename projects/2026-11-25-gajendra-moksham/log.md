@@ -328,3 +328,9 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
   color_check OK.
 - Sent ~16:02: Telegram sendVideo (200) + the draft post text (notify-phone) + SendUserFile. **WAITING** for the owner's
   word-for-word OK of video + IG/FB caption + YouTube title/description, and the post date. Nothing scheduled.
+
+## 2026-12-10 09:15: Ep 3 APPROVED (video + post text as sent), YouTube Thu 10 Dec 18:00 IST
+- Owner (relayed by the main session, quoted): "Approved Thrusday 6:00pm" → today 18:00 IST (6 PM, not 06:00).
+- HEVC upload copy (<10 MB: 1.4 Mbps video + 128k AAC, ~9 MB) queued as systemd user timer `ep3-yt-encode` at 15:36
+  (market hours until 15:35). Then upload + schedule 18:00 in Studio. If scheduling for 18:00 becomes impossible: do NOT
+  publish now, ask the owner. IG/FB: the owner posts by hand.
