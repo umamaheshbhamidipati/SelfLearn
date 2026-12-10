@@ -334,3 +334,14 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 - HEVC upload copy (<10 MB: 1.4 Mbps video + 128k AAC, ~9 MB) queued as systemd user timer `ep3-yt-encode` at 15:36
   (market hours until 15:35). Then upload + schedule 18:00 in Studio. If scheduling for 18:00 becomes impossible: do NOT
   publish now, ask the owner. IG/FB: the owner posts by hand.
+
+## 2026-12-10 15:42-15:55: Ep 3 SCHEDULED on YouTube
+- HEVC copy `media/out/ep3-gajendra-yt.mp4` (1.4 Mbps + AAC 128k, 8.1 MB, 47.7 s) encoded 15:36-15:41 (systemd timer).
+- UmaAI Studio: https://youtube.com/shorts/ytFYcqQkaik, **public Thu 10 Dec 2026 6:00 PM (GMT+05:30 Local Time)**,
+  private until then (Studio edit page read back: Dec 10, 2026, 6:00 PM).
+- Title/description set via JS and read back: title exact; description 998 chars, identical to the approved text
+  (innerText adds only a trailing newline). AI use = Yes; not made for kids; playlists Gajendra Moksham + Devotional
+  Stories ("2 playlists"). Copyright/guidelines checks were still running at schedule time.
+- Gotcha: picking a date in the schedule picker leaves the time at 12:00 AM (Schedule is disabled for a past time);
+  typing the time does not take, pick it from the list.
+- On 10 Dec after it goes public: `scripts/metrics.py post`. Instagram + Facebook: the owner posts by hand.

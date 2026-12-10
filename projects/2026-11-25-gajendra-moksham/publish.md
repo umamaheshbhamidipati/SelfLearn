@@ -87,6 +87,7 @@ Altered or synthetic content: YES. Not made for kids. Playlists: as Ep 1.
 
 ## Ep 3, Instagram + Facebook caption
 APPROVED by the owner 10 Dec (relayed by the main session, quoted: "Approved Thrusday 6:00pm"): video `ep3-gajendra.mp4` + this text as sent. YouTube: Thu 10 Dec 2026 18:00 IST (6 PM, not the usual 06:00).
+YouTube SCHEDULED 10 Dec ~15:50: https://youtube.com/shorts/ytFYcqQkaik, public Thu 10 Dec 2026 18:00 (GMT+05:30).
 Pothana was not checked for Ep 3, so the source line names the Bhagavatam 8th canto, not Pothana.
 
 పిలిచిన భక్తుడి కోసం… స్వామి స్వయంగా దిగి వచ్చాడు! 🙏
