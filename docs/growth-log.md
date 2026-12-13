@@ -260,3 +260,55 @@ The Diwali Lakshmi "After 7 days" table was already filled on 22 Nov.
    subscribers) is still the channel's best video and Lion is the only other నీతి కథ (35 views; posted the same day as SM Ep 3).
    Plan one more 30 s moral story as the reserve Short, so a stalled series does not stall the channel; read it against Tenali
    at 7 days before calling it a pattern.
+
+## 2026-12-13 (weekly growth check, scheduled, about 10:05 IST)
+
+YouTube Studio read in Chrome (read-only; Studio lags ~2 days). **Instagram and Facebook not read** (no Meta browser
+automation since the 24 Nov checkpoint; no owner present). Gajendra Ep 3 registered in `docs/posts.csv` (YouTube only;
+the Instagram/Facebook posts are the owner's and were not reported). 3 rows added to `docs/metrics.csv`: Ep 3 (3d), Ep 2
+(10d; the 7d reading was missed) and Ep 1 (13d). The Diwali Lakshmi "After 7 days" table was already filled on 22 Nov.
+The public channel page rendered without images during the check, so avatar/banner were not confirmed this week.
+
+| UmaAI Studio (YouTube) | 2026-12-13 | Change since 2026-12-06 |
+|---|---|---|
+| Total subscribers | **57** | +0 (flat since about 29 Nov) |
+| Last 7 days (to ~11 Dec) | 304 views, 1.0 watch h, **0 subscribers** | first 7-day reading in this log |
+| Views, last 28 days (14 Nov–11 Dec) | 16.3K | 16.1K (window moved) |
+| Watch time, last 28 days | 62.1 h | 61.8 h |
+| Subscribers, last 28 days | +47 | +51 (early-Nov gains leaving the window) |
+| 48-hour views | 55 | 28 |
+| Traffic, 28 days | Suggested 70%, browse 18%, channel pages 4% | about the same |
+| Audience | 7.5K monthly; 99% new viewers; male 25–34 | same |
+
+| Post | Age | Views | Stayed / swiped | % viewed | Subs | Likes | Other |
+|---|---|---|---|---|---|---|---|
+| Gajendra Ep 3 (10 Dec 18:00) | 2d16h | **251** | **51.8% / 48.2%** | 50% | 0 | 7 | 0.9 watch h; 48h: Shorts feed 37, channel pages 1 |
+| Gajendra Ep 2 | 10d | 34 | 38.7 / 61.3% | | 0 | 1 | unchanged since 3d; 48h views 0 |
+| Gajendra Ep 1 | 13d | 202 (list 203) | 55.6 / 44.4% | | 1 | 6 | unchanged since 6d; 48h views 0 |
+| Other lifetime views (content list, 13 Dec) | | Tenali 4,415 · Tripurasura Ep 2 2,858 · Chandra 2,477 · Tripurasura Ep 1 1,969 · Tripurasura Ep 3 1,311 · Karthika 1,279 · SM Ep 3 1,187 · Diwali Lakshmi 288 · Happy Diwali 138 · SM Ep 4 124 · SM Ep 2 104 · Lion 35 · SM Ep 1 13 | | | | | |
+
+- **Ep 3 got a Shorts-feed test that Ep 1 and Ep 2 did not**: 37 of its 38 48-hour views came from the Shorts feed and it
+  passed Ep 1's lifetime views in under 3 days. Its stayed rate (51.8%) is back in the Tripurasura range (49-64%) after
+  Ep 2's 38.7%. Ep 3 opened on the chakra strike (the 6 Dec improvement #2), but it also went out at 18:00 instead of 06:00
+  and is a finale: three changes at once, so this is a hint, not a result.
+- **The whole Gajendra series has about 490 views; Tripurasura's three parts have about 6,100.** Ep 1 and Ep 2 stopped
+  completely (48-hour views 0). Subscribers stayed at 57 for a second week and the channel gained 0 in the last 7 days.
+- **No upload from 4 to 9 Dec** (6 days). The back catalogue moved by single digits all week (Tenali +3, Tripurasura Ep 2
+  +40, Karthika +7): reach still comes only from new Shorts in their first 2-3 days.
+- **Experiments:** no open experiment has a video 7+ days old; E1, E2 and E6 were already closed as inconclusive (not
+  measured). No new experiment was registered for Gajendra, so nothing to judge this week.
+
+### 3 improvements
+
+1. **Post the next Short by Wed 16 Dec and make it a నీతి కథ, registered as E7 before posting with a YouTube metric.**
+   Flow credits reset Tue 15 Dec 15:47. Tenali (4,415 views) is still the channel's best Short, while the last devotional
+   series reached 490 views. E7: variable = genre (moral story vs devotional series part); success = at least 1,000 views
+   and at least 55% stayed at 7 days in Studio. Claude can read both, unlike the Instagram-only metrics of E1/E2/E6.
+2. **Put a subscribe line back on the end card of every Short.** Tripurasura Ep 3 with the subscribe ask gave ~3.1
+   subscribers per 1,000 views; Gajendra Ep 3 has none and got 0 on 251 views, and the channel got 0 in 7 days. Use the
+   E6 wording that the owner already approved (Telugu, one line, last 2 seconds); it costs no credits.
+3. **Keep the action-first opening and test the 18:00 slot once more.** Ep 3 (chakra strike on frame 1, 18:00) held 51.8%
+   and got a feed test; Ep 2 (calm opening, 06:00) lost 61% at the swipe and did not. For the next Short keep the action
+   opening and post at 18:00 again, then compare 48-hour views with Ep 3 before choosing a default time. Owner, optional:
+   one Instagram Insights screenshot of Gajendra Ep 3 on Thu 17 Dec (7 days) would give the first Instagram reading since
+   21 Nov.
