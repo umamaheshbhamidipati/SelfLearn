@@ -66,3 +66,6 @@ Higgsfield credits expire monthly: use them each month or the test costs more th
 **Check 13 Dec (weekly growth check): no verdicts due.** E1, E2 and E6 are closed; no experiment was registered for
 Gajendra Moksham Ep 1-3, so there is nothing to judge. Suggested next (not registered; owner to OK before posting):
 E7, a నీతి కథ Short vs the devotional series, success metric on YouTube Studio at 7 days (views ≥ 1,000 and stayed ≥ 55%).
+
+**Check 20 Dec (weekly growth check): no verdicts due.** No new video since Gajendra Ep 3 (10 Dec, no experiment
+registered). E7 is still only a suggestion: not registered, no video made.

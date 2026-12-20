@@ -312,3 +312,52 @@ The public channel page rendered without images during the check, so avatar/bann
    opening and post at 18:00 again, then compare 48-hour views with Ep 3 before choosing a default time. Owner, optional:
    one Instagram Insights screenshot of Gajendra Ep 3 on Thu 17 Dec (7 days) would give the first Instagram reading since
    21 Nov.
+
+## 2026-12-20 (weekly growth check, scheduled, about 10:05 IST)
+
+YouTube Studio read in Chrome (read-only; Studio lags ~2 days). **Instagram and Facebook not read** (no Meta browser
+automation since the 24 Nov checkpoint; no owner present; no owner screenshot of Gajendra Ep 3 arrived). The channel's
+7-day period tab did not switch in the new "Channel insights" view, so this week's change comes from the content-list
+totals instead. The public channel page rendered blank again, so avatar/banner were not confirmed. 16 rows added to
+`docs/metrics.csv` (YouTube, views-only late/28d readings for every Short, plus Gajendra Ep 3 at 10d with retention).
+**No new upload since Gajendra Ep 3 on 10 Dec** (10 days).
+
+| UmaAI Studio (YouTube) | 2026-12-20 | Change since 2026-12-13 |
+|---|---|---|
+| Total subscribers | **57** | +0 (flat for a third week) |
+| Lifetime Shorts views (sum of content list) | **16,722** | **+36 in 7 days** (16,686 on 13 Dec) |
+| Views, last 28 days (21 Nov–18 Dec) | 8.7K | 16.3K (the big 16–24 Nov launches left the window) |
+| Watch time, last 28 days | 32.2 h | 62.1 h |
+| Subscribers, last 28 days | +21 (42% fewer than the previous 28 days) | +47 |
+| 48-hour views | **0** | 55 |
+| Traffic, 28 days | Suggested 60%, browse 32%, channel pages 5% | Suggested 70%, browse 18% |
+| Audience | 3.9K monthly; 96% new viewers; male 25–34 | 7.5K monthly |
+
+| Post | Age | Views | Stayed / swiped | % viewed | Subs | Likes | Other |
+|---|---|---|---|---|---|---|---|
+| Gajendra Ep 3 (10 Dec 18:00) | 9d16h | **255** | 52.2% / 47.8% | 50% | 0 | 7 | 0.9 watch h; 124 unique viewers; Shorts feed 95%; 48h views 0 |
+| Gajendra Ep 1 / Ep 2 | 20d / 17d | 203 / 34 | (13 Dec) 55.6 / 38.7% stayed | | 1 / 0 | | unchanged |
+| Week's movers (content list) | | Tripurasura Ep 2 2,878 (+20) · Tripurasura Ep 1 1,977 (+8) · Ep 3 255 (+4) · Tenali 4,417 (+2) · Chandra 2,479 (+2) · all others +0 | | | | | |
+
+- **Gajendra Ep 3 stopped at day 3**: 251 views on 13 Dec, 255 now. Same curve as every Short before it (the 29 Nov lesson):
+  a Short's YouTube life is its first 2-3 days, so with no upload for 10 days the channel is at 48-hour views 0 and +36
+  views for the whole week.
+- **Subscribers flat at 57 for three weeks.** The last 28 days show +21, all from the late-November posts now ageing out;
+  next week's 28-day figures will fall again unless something new is posted.
+- **The Gajendra series ended at ~490 views in total** against ~6,170 for Tripurasura's three parts; Ep 3's stayed rate
+  (52.2%) is normal, so the gap is reach (feed tests), not retention.
+- **Experiments:** none due. E7 (నీతి కథ vs devotional series, YouTube metric) was suggested on 13 Dec but not registered
+  and no video was made; nothing to judge. The 13 Dec "post by Wed 16 Dec" improvement did not happen.
+
+### 3 improvements
+
+1. **Post one Short this week, before Thu 24 Dec, even a small one.** Ten days with no upload took the channel to 48-hour
+   views 0 and +36 views a week; every past spike came from a new Short in its first 3 days. Flow credits reset on 15 Dec,
+   so the budget exists: make the reserve నీతి కథ (Tenali style, 30 s, 4-5 clips) and register it as E7 first (success at
+   7 days in Studio: ≥1,000 views and ≥55% stayed), so the owner's OK covers one short list and one cap.
+2. **Book the 7-day reading on the day of posting.** Gajendra Ep 2 and Ep 3 both missed their 7-day reading because the
+   weekly check falls on Sunday; when the owner schedules a Short, add a one-off reminder (or a short scheduled Studio
+   check) for posting day + 7, so E7 is judged on the pre-set day and not 10 days later.
+3. **Add the one-line Telugu subscribe ask to the end card of the next Short.** Gajendra Ep 3 got 0 subscribers from 255
+   views and the channel is flat at 57 for three weeks; Tripurasura Ep 3 with the ask gave ~3 per 1,000 views. It costs no
+   credits; use the wording the owner already approved for E6.
