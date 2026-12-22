@@ -1,6 +1,6 @@
 # Brief: Sankranti 2027 (UmaAI Studio)
 
-Status 22 Dec 2026: **options sent to the owner; waiting for a pick.** Nothing generated, 0 credits spent.
+Status 22 Dec 2026: **owner picked Option A** ("Go with the Kanuma cattle story", 22 Dec, relayed by the main session). Script, shot list and cap sent for approval; 0 credits spent.
 
 ## Dates (checked 22 Dec, two panchang sites agree)
 - **Makara Sankranti: Fri 15 Jan 2027.** The Sun enters Makara about 21:14 IST on 14 Jan, after sunset, so the
