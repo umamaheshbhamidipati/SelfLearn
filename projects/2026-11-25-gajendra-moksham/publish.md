@@ -108,3 +108,45 @@ YouTube title: గజేంద్ర మోక్షం 3: మోక్షం | 
 YouTube description: the caption above with the last line replaced by
 #shorts #GajendraMoksham #LordVishnu #SudarshanaChakra #TeluguDevotional #Bhagavatam #TeluguBhakti #AIvideo
 Altered or synthetic content: YES. Not made for kids. Playlists: as Eps 1-2. Post date: Thu 10 Dec 18:00 IST.
+
+# Full video (Eps 1-3 joined), DRAFT 22 Dec 2026, NOT approved: the owner approves word for word + a post time
+File: `media/out/gajendra-full.mp4` (1080x1920, 2:05, `build_full.sh`); YouTube upload copy `gajendra-full-yt.mp4` (HEVC <10 MB);
+phone preview `gajendra-full-phone.mp4`. 9:16 and under 3 min, so YouTube files it as a Short. 0 credits. No music.
+Ep 1 and Ep 2 are cut where their spoken teaser ("తర్వాతి భాగంలో… X") starts, so their end cards are gone; one end card
+at the end: "గజేంద్ర మోక్షం / పూర్తి కథ / UmaAI Studio". Chapters from the frames kept (Ep 1 966, Ep 2 882 at 24 fps).
+
+## Full video, Instagram + Facebook caption (owner posts by hand)
+మొసలి పట్టు నుంచి మోక్షం వరకు… గజేంద్రుడి కథ, మూడు భాగాలు ఒకేచోట. 🐘🙏
+
+త్రికూట పర్వతం దగ్గరి సరస్సులో ఒక బలమైన మొసలి గజరాజు కాలిని పట్టుకుంది; వెయ్యి సంవత్సరాల పోరాటం. తన బలం, తనవాళ్లు ఎవరూ కాపాడలేరని తెలిసి గజేంద్రుడు "నువ్వే దిక్కు" అని ప్రార్థించాడు. ఆ పిలుపు వినగానే శ్రీమహావిష్ణువు గరుడుని ఎక్కి వచ్చాడు; సుదర్శన చక్రం మొసలి పట్టును తెంచింది. మొసలి హూహూ గంధర్వుడిగా, గజేంద్రుడు ఇంద్రద్యుమ్న మహారాజుగా శాపం తీరి విముక్తులయ్యారు. శ్రీమద్భాగవతం అష్టమ స్కంధంలోని కథ.
+
+గజేంద్ర మోక్షం, పూర్తి కథ (3 భాగాలు). 🪔
+
+🔖 సేవ్ చేసుకోండి, కుటుంబంతో షేర్ చేయండి.
+
+Gajendra Moksham, the complete story in three parts: a crocodile seizes the elephant king Gajendra in a lotus lake on Mount Trikuta, and the struggle lasts a thousand years. Gajendra surrenders and calls out; Vishnu rises from yoga nidra on Adishesha, mounts Garuda and sends the Sudarshana chakra. The crocodile is freed as the Gandharva Huhu, and Gajendra, once King Indradyumna, goes with the Lord to Vaikuntha. From the Srimad Bhagavatam, 8th canto.
+
+Made with AI (Google Flow / Veo, Nano Banana); AI narration (Gemini TTS). No music.
+
+#GajendraMoksham #LordVishnu #TeluguDevotional #Bhagavatam #AIvideo
+
+## Full video, YouTube
+Title: గజేంద్ర మోక్షం పూర్తి కథ (3 భాగాలు) | Gajendra Moksham Full Story #shorts
+Description:
+మొసలి పట్టు నుంచి మోక్షం వరకు… గజేంద్రుడి కథ, మూడు భాగాలు ఒకేచోట. 🐘🙏
+
+త్రికూట పర్వతం దగ్గరి సరస్సులో ఒక బలమైన మొసలి గజరాజు కాలిని పట్టుకుంది; వెయ్యి సంవత్సరాల పోరాటం. తన బలం, తనవాళ్లు ఎవరూ కాపాడలేరని తెలిసి గజేంద్రుడు "నువ్వే దిక్కు" అని ప్రార్థించాడు. ఆ పిలుపు వినగానే శ్రీమహావిష్ణువు గరుడుని ఎక్కి వచ్చాడు; సుదర్శన చక్రం మొసలి పట్టును తెంచింది. మొసలి హూహూ గంధర్వుడిగా, గజేంద్రుడు ఇంద్రద్యుమ్న మహారాజుగా శాపం తీరి విముక్తులయ్యారు. శ్రీమద్భాగవతం అష్టమ స్కంధంలోని కథ.
+
+00:00 భాగం 1: పట్టు (The Grip)
+00:40 భాగం 2: శరణు (Surrender)
+01:17 భాగం 3: మోక్షం (Release)
+
+🔖 సేవ్ చేసుకోండి, కుటుంబంతో షేర్ చేయండి. మరిన్ని భక్తి కథల కోసం సబ్‌స్క్రైబ్ చేయండి.
+
+Gajendra Moksham, the complete story in three parts: a crocodile seizes the elephant king Gajendra in a lotus lake on Mount Trikuta, and the struggle lasts a thousand years. Gajendra surrenders and calls out; Vishnu rises from yoga nidra on Adishesha, mounts Garuda and sends the Sudarshana chakra. The crocodile is freed as the Gandharva Huhu, and Gajendra, once King Indradyumna, goes with the Lord to Vaikuntha. From the Srimad Bhagavatam, 8th canto.
+
+Made with AI (Google Flow / Veo, Nano Banana); AI narration (Gemini TTS). No music.
+
+#shorts #GajendraMoksham #LordVishnu #SudarshanaChakra #TeluguDevotional #Bhagavatam #TeluguBhakti #AIvideo
+(end of description)
+Altered or synthetic content: YES. Not made for kids. Playlists: గజేంద్ర మోక్షం | Gajendra Moksham + భక్తి కథలు | Devotional Stories. Post time: owner to choose.

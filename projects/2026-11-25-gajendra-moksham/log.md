@@ -345,3 +345,18 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 - Gotcha: picking a date in the schedule picker leaves the time at 12:00 AM (Schedule is disabled for a past time);
   typing the time does not take, pick it from the list.
 - On 10 Dec after it goes public: `scripts/metrics.py post`. Instagram + Facebook: the owner posts by hand.
+
+## 2026-12-22 10:40-11:40: Full video (Eps 1-3 joined, 0 credits; side session, owner asked 22 Dec to fill the gap since 10 Dec)
+- Model: Samudra Manthan full video (teasers + next-part cards cut, one end card), but kept **9:16 vertical** (2:05, a Short):
+  the episodes are 1080x1920 and a 16:9 frame would add a blurred side fill and a much longer render.
+- Stream copy was not possible cleanly: Ep 1/Ep 2 L9 captions are burned in WITH the teaser words. So `build_full.sh` uses the
+  caption-free graded masters (`ep*-gajendra-graded.mp4`) + each episode's final mix, and re-burns `captions-full.ass`
+  (made from captions-ep1..3.ass: shifted, L9 teaser words removed, Eps 1-2 end cards dropped, Ep 3 card Sub = "పూర్తి కథ").
+- Cut points from L9 TTS RMS (0.1 s steps): Ep 1 voice ends 39.96, teaser 40.73 → cut **40.25 s** (frame 966); Ep 2 voice ends
+  36.37, teaser 37.02 → cut **36.75 s** (frame 882); Ep 3 whole (1145 frames, ends on its card). 0.2 s audio fade into each cut.
+  Trim after setpts+fps (Samudra VFR lesson). Total 124.71 s. Chapters 0:00 / 0:40 / 1:17.
+- Filter graph checked on a 2 s ultrafast test. Full render = systemd user timer `gajendra-full` at **15:40** (nice 19),
+  log `media/out/gajendra-full-build.log`: x264 master, 720p phone copy, HEVC 2-pass ~500 kbps upload copy (<10 MB), check.
+- Draft post text (IG/FB caption + YouTube title/description) in `publish.md` "Full video": NOT approved.
+NEXT: after the render: preflight → Telegram video + notify-phone with the text → owner's word-for-word OK + post time →
+schedule in Studio (steps in the Ep 2 / Ep 3 entries) → `metrics.py post` with slug `gajendra-full`.
