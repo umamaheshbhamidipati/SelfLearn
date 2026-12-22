@@ -360,3 +360,14 @@ Approve each, stop at 60) → TTS (9 lines fits the 10/day free limit) → `buil
 - Draft post text (IG/FB caption + YouTube title/description) in `publish.md` "Full video": NOT approved.
 NEXT: after the render: preflight → Telegram video + notify-phone with the text → owner's word-for-word OK + post time →
 schedule in Studio (steps in the Ep 2 / Ep 3 entries) → `metrics.py post` with slug `gajendra-full`.
+
+## 2026-12-22 15:40-16:30: Full video rendered, preflight PASS, sent for approval
+- Timer `gajendra-full` 15:40-16:24 (EXIT 0): `gajendra-full.mp4` 1080x1920 tv, 124.71 s, 189 MB (crf 19), -16.2 LUFS, peak
+  -3.0 dBFS; `gajendra-full-phone.mp4` 720p 19.5 MB; `gajendra-full-yt.mp4` HEVC 9.4 MB (~500 kbps, softer than the episodes).
+- Preflight PASS: 27-frame sheet in story order, no mid-video end card; frames at 39.9/40.4/76.4/77.1 s: L9 captions without
+  the teaser words, next line's caption right after the cut; end card గజేంద్ర మోక్షం / పూర్తి కథ / UmaAI Studio; AI marks visible;
+  color_check OK (R/B 0.92). Audio RMS at the cuts: Ep 1 voice ends ~39.9, Ep 2 starts ~40.4; Ep 2 ends ~76.6, Ep 3 starts
+  ~77.15; no teaser audible. Gaps between narrators are short (~0.5 s) but clean.
+- Sent ~16:30: Telegram sendVideo (200) + notify-phone x3 (PASS summary + questions; YouTube title/description; IG/FB caption).
+  Asked: word-for-word OK, post time (suggested Wed 23 Dec 18:00 IST), upload = 9.4 MB HEVC unless the owner picks the full file.
+  **WAITING** for the owner. Nothing uploaded or scheduled.
