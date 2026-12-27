@@ -69,3 +69,7 @@ E7, a నీతి కథ Short vs the devotional series, success metric on YouT
 
 **Check 20 Dec (weekly growth check): no verdicts due.** No new video since Gajendra Ep 3 (10 Dec, no experiment
 registered). E7 is still only a suggestion: not registered, no video made.
+
+**Check 27 Dec (weekly growth check): no verdicts due.** Nothing posted since Gajendra Ep 3 (10 Dec, no experiment registered).
+E7 is still only a suggestion: not registered, no video made. Baselines for it, since published: Tenali 4,421 views, 73.9% stayed,
+93% viewed, 5 shares; the other moral story (Lion) 35 views, so one good result would not prove a genre effect.

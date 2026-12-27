@@ -361,3 +361,63 @@ totals instead. The public channel page rendered blank again, so avatar/banner w
 3. **Add the one-line Telugu subscribe ask to the end card of the next Short.** Gajendra Ep 3 got 0 subscribers from 255
    views and the channel is flat at 57 for three weeks; Tripurasura Ep 3 with the ask gave ~3 per 1,000 views. It costs no
    credits; use the wording the owner already approved for E6.
+
+## 2026-12-27 (weekly growth check, scheduled, about 10:05 IST)
+
+YouTube Studio read in Chrome (read-only; Studio lags ~2 days, figures run to 25 Dec). **Instagram and Facebook not read**
+(no Meta browser automation since the 24 Nov checkpoint; no owner screenshots). 17 rows added to `docs/metrics.csv`; for 8
+Shorts they include average view duration and shares, read from each video's Engagement tab. The public channel page
+loaded this time: **diya picture and banner both show**. **No new upload since 10 Dec** (17 days).
+
+| UmaAI Studio (YouTube) | 2026-12-27 | Change since 2026-12-20 |
+|---|---|---|
+| Total subscribers | **57** | +0 (flat for a fourth week) |
+| Last 7 days (19–25 Dec) | **10 views, 0.0 watch h, 0 subscribers** | (7-day view not readable on 20 Dec; 13 Dec: 304 views, 1.0 h, 0) |
+| Lifetime | 16.8K views, 63.5 watch h, +57 subscribers | first lifetime watch-time reading in this check |
+| Lifetime Shorts views (sum of content list) | **16,733** | **+11** (+36 the week before) |
+| Views, last 28 days (28 Nov–25 Dec) | 635 | 8.7K (the November launches have left the window) |
+| Watch time, last 28 days | 2.0 h | 32.2 h |
+| Subscribers, last 28 days | +1 | +21 |
+| 48-hour views | 1 | 0 |
+| Monthly audience | 280 (97.1% new viewers) | 3.9K |
+| Shorts, 28 days | stayed 50.2%, swiped 49.8%; Shorts feed 82.5%, search 11.7%, channel pages 4.4% | |
+
+Per Short, since published (sorted by views):
+
+| Post | Length | Views | Avg view duration | % viewed | Stayed / swiped | Likes | Shares |
+|---|---|---|---|---|---|---|---|
+| Tenali (18 Nov) | 0:31 | **4,421** | **0:29** | **93%** | **73.9 / 26.1%** | 126 | **5** |
+| Tripurasura Ep 2 | 0:38 | 2,878 | 0:24 | 65% | 56.7 / 43.3% | 80 | 1 |
+| Chandra | 0:30 | 2,480 | 0:25 | 84% | 49.9 / 50.1% | 72 | 1 |
+| Tripurasura Ep 1 | 0:47 | 1,983 | 0:25 | 54% | 63.6 / 36.4% | 37 | 1 |
+| Tripurasura Ep 3 | 0:35 | 1,311 | 0:23 | 66% | 48.9 / 51.1% | 26 | 2 |
+| Gajendra Ep 3 | 0:48 | 255 | 0:24 | 50% | 52.2 / 47.8% | 7 | 0 |
+| Gajendra Ep 1 | 0:45 | 203 | 0:20 | 44% | 55.0 / 45.0% | 6 | 1 |
+| Gajendra Ep 2 | 0:41 | 34 | 0:15 | 38% | 36.4 / 63.6% | 1 | 0 |
+
+Views only: Karthika 1,279 · SM Ep 3 1,187 · Diwali Lakshmi 288 · Happy Diwali 138 · SM Ep 4 124 · SM Ep 2 104 · SM full
+video (16:9) 70 · Lion 35 · SM Ep 1 13. Subscribers: Gajendra Ep 1 +1, Ep 3 0; not read for the others this week.
+
+- **The channel is idle, not declining for a new reason**: 10 views in 7 days after 17 days without an upload. The fall in
+  the 28-day figures is the November posts leaving the window.
+- **People watch about 24 seconds whatever the length.** The five Shorts above 1,000 views average 0:23–0:29, so the two
+  30-second ones reach 84–93% viewed and the 35–47 s ones 54–66%. Part of this is arithmetic (same seconds, longer video),
+  and genre and topic differ too, so it is a hint, not proof.
+- **Tenali leads on every measure** (views, stayed, duration, likes, shares), but it is one video, and the other moral
+  story (Lion) has only 35 views. Genre alone does not explain it.
+- **Two items wait for the owner since 22 Dec:** the Gajendra full video (rendered, preflight PASS) and the Sankranti shot
+  list (Flow cap 80). Both logs still say waiting; no later approval is recorded in the repo.
+- **Gate (14 Feb 2027):** 17 of 30 YouTube posts are out. The other 13 in 7 weeks means about 2 a week.
+- **Experiments:** none due. E7 is still not registered. The three improvements of 20 Dec did not happen (nothing posted).
+
+### 3 improvements
+
+1. **Restart uploads this week with the Gajendra full video, which is already finished and costs 0 credits.** The owner only
+   has to approve the text and a time (suggested: the next free day at 18:00). Expect modest results: it runs 2:05 and viewers
+   stay about 24 s. Its job is to end the 17-day gap. Book its 7-day reading on the day it is scheduled.
+2. **Cut the Sankranti Short from 40–45 s to about 30 s before any clip is generated.** Merge lines 2–3 and 5–6 of
+   `narration.txt` and drop one or two still shots, so the mix-up joke lands before second 15 and the end card before second
+   30. Success at 7 days in Studio: at least 75% viewed (Tenali 93%, Chandra 84%; 35–48 s Shorts 38–66%).
+3. **Make one 30 s moral story from stills only (0 credits) for the gap before 12 Jan, and register it as E7 first.** Use the
+   Tenali format (`scripts/micro.sh`). E7 as proposed on 13 Dec: at least 1,000 views and at least 55% stayed at 7 days. It also
+   tests whether Tenali was a genre effect or a one-off, and moves toward the 2 posts a week the gate needs.
