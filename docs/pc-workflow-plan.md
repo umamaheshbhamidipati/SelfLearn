@@ -75,3 +75,9 @@ Realme 12 Pro: record 1080p (30 fps), steady, good light, voice clear. Quick cut
 - Flow only through Claude in Chrome in the owner's browser, owner approves each batch; never hide the AI watermark; label AI content.
 - No media in git; no secrets in git; commit and push text after each video.
 - No real people's likeness, copyrighted characters or music.
+
+## Colab GPU check (28 Dec 2026, read-only in the owner's Chrome)
+- Colab plan page: "Current plan: Google AI plans"; **239.43 compute units** available (units expire 90 days after grant).
+- Runtime → Change runtime type (welcome notebook, cancelled, nothing saved): **G4 GPU selectable**, also A100, L4, T4, v5e-1/v6e-1 TPU. H100 greyed out ("Upgrade to Google AI Ultra").
+- G4 = RTX PRO 6000, 96 GB; third-party figure ~10 units/hour, so ~20-24 h on the current balance. Not measured by us yet.
+- Possible uses: upscale 720p Veo clips to 1080p; open video models without Flow credits. Official Colab MCP server exists (Google, Mar 2026). Nothing installed yet; a first test needs the owner's OK.
