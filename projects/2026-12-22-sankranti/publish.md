@@ -38,6 +38,7 @@
 ---
 
 # DRAFT post text (28 Dec 2026, NOT approved yet: the owner approves word for word before anything is posted or scheduled)
+APPROVED by the owner 28 Dec ("Kanuma video approved, schedule Tue 12 Jan 6pm", main session, relayed by AI Video): video `kanuma.mp4` + the text below exactly as sent in commit 9c5b23a. YouTube SCHEDULED 28 Dec ~20:10: https://youtube.com/shorts/hdugY3gu7AU, public Tue 12 Jan 2027 6:00 PM IST, private until then.
 
 Instagram + Facebook are posted **by the owner, by hand** (no Meta automation). Files: `media/out/kanuma.mp4` (upload) /
 `kanuma-phone.mp4` (preview). Voice: Gemini TTS (Achird). Music: none (the clips' own Veo sound only). Post: Tue 12 Jan 2027 18:00 IST.

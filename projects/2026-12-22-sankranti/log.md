@@ -58,3 +58,16 @@ One lesson (also add to `docs/lessons.md`):
   end card readable; colours OK (R/B 1.07); Veo watermark visible, not cropped. Notes: Shiva's cobra glows neon-blue; white rangoli
   dots in K-09 look a little like lettering. Not checked by ear (no speakers here): owner to listen.
 - Sent kanuma-phone.mp4 + publish.md draft text to the owner for word-for-word approval. YouTube is scheduled only after that.
+- 19:35 Owner approved: "Kanuma video approved, schedule Tue 12 Jan 6pm" (relayed by AI Video). publish.md unchanged since 9c5b23a (git diff empty). Scheduling YouTube.
+
+## 28 Dec ~20:00-20:12: SCHEDULED on YouTube
+- UmaAI Studio: **https://youtube.com/shorts/hdugY3gu7AU**, public **Tue 12 Jan 2027 6:00 PM** (browser TZ Asia/Calcutta; Studio edit
+  page read back: Jan 12, 2027 / 6:00PM, "private before publishing"), visibility Scheduled.
+- Upload file `media/out/kanuma-yt.mp4` (HEVC 1.3 Mbps 2-pass + AAC 128k, 8.5 MB, 47.8 s). The first 500k copy (3.5 MB) was too soft:
+  re-encoded (~10 min each encode on this laptop).
+- Title/description set via JS (execCommand insertText) and read back on the edit page: title exact; description 856 UTF-16 units =
+  852 code points + 4 emoji surrogates, identical to the approved text. AI use = Yes; not made for kids; no age restriction;
+  playlist Devotional Stories. Checks: "Checks complete" before scheduling.
+- Gotcha: typing "#" in the description opens a hashtag suggestion list over the dialog: click the "Details" heading to close it (not Escape).
+- NEXT (12 Jan after 18:00): confirm public, then `scripts/metrics.py post` (slug `kanuma`, youtube, 2027-01-12). Instagram +
+  Facebook: the owner posts by hand with the approved caption; register those links when the owner sends them.
