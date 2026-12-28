@@ -83,10 +83,17 @@ Realme 12 Pro: record 1080p (30 fps), steady, good light, voice clear. Quick cut
 - Possible uses: upscale 720p Veo clips to 1080p; open video models without Flow credits. Official Colab MCP server exists (Google, Mar 2026). Nothing installed yet; a first test needs the owner's OK.
 - **Owner, 28 Dec: "Yes, after Sankranti"** to a small 720p→1080p upscale test on one Gajendra clip (G4, ~1 hour of units, 0 Flow credits), once the Sankranti Short is approved and scheduled. Plan the test (tool, notebook, cost) and get the owner's OK on that plan before running anything on Colab.
 
-### Upscale test plan (28 Dec, for the owner's OK; nothing run yet)
+### Upscale test plan (28 Dec; owner OK, run 28 Dec: result below)
 - **Clip:** Gajendra `1-07.mp4` (720×1280, 24 fps, 7.9 s, 190 frames; elephant eye close-up = skin/texture detail). 0 Flow credits.
 - **Tool:** Real-ESRGAN (open source, BSD-3), model `realesr-general-x4v3`, output scaled to 1080×1920. Runs inside Colab only; nothing installed on this laptop.
 - **How:** copy the clip to `gdrive:SelfLearn/colab-test/` with rclone; one new notebook "UmaAI upscale test" in the owner's Drive; G4 runtime; Claude types the cells via Claude in Chrome (no Colab MCP install for this first test); disconnect and delete the runtime right after so units stop.
 - **Cost:** expect well under 1 hour of G4 (≈10 units or less of 239). Hard stop: 15 units / 90 minutes, whichever comes first.
 - **Judge:** a side-by-side sheet (our current lanczos+sharpen 1080p vs Real-ESRGAN) of 3 frames, plus a 1080p crop of the eye. Verdict: PASS only if clearly sharper with no waxy skin or new artefacts. The owner sees one sheet.
 - **If PASS:** add an optional `upscale` step to the pipeline for hero/face shots; if FAIL, keep lanczos and note why in `docs/lessons.md`.
+
+### Upscale test result (28 Dec, run after the owner's "OK, run it")
+- **Verdict: FAIL, keep lanczos + sharpen.** Real-ESRGAN `realesr-general-x4v3` gives crisper edges (headdress bells, wrinkle lines) and no shimmer (frame-to-frame difference on the eye crop 11.5 vs 12.8 for our path). But fine skin texture becomes a smooth, "painted" surface in flat and shadow areas (seen at 2× zoom), and the colour came out slightly cooler (mean RGB 85/89/96 vs 87/91/95, likely a BT.601/709 mismatch in the PNG round-trip). Sheet + 3-line verdict sent to the owner by Telegram.
+- **Cost:** 239.43 → 238.64 = **0.79 compute units**; runtime ~8 min (upscale of 190 frames: 116 s). 0 Flow credits.
+- **GPU:** G4 was not available when connecting; Colab gave an **A100 40 GB** instead (same job, same cap). Runtime deleted afterwards ("No active sessions" confirmed).
+- **Snag:** pip `basicsr` no longer builds on Colab ("Failed to build basicsr"). Worked around by defining the small SRVGGNetCompact network in the notebook (same weights, same pre-pad 10 + Lanczos to 1080×1920 as RealESRGANer). Notebook "UmaAI upscale test" is in `gdrive:SelfLearn/colab-test/` (Drive copy has the old cells 2 and 5; the working code was typed in Colab as a base64 one-liner).
+- **Not tested:** a deity/human face clip, and Real-ESRGAN's denoise-strength blend (`-dn 0.5`, mixes in the `wdn` model to keep texture). A retest would cost under 1 unit if ever wanted; not planned.
