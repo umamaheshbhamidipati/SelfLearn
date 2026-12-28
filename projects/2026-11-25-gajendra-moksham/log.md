@@ -388,3 +388,9 @@ schedule in Studio (steps in the Ep 2 / Ep 3 entries) → `metrics.py post` with
   time to 12:00 AM: 6:00 PM picked from the list (as in Ep 3). Navigating away while "Saving" is blocked by a Leave-site dialog: wait.
 - NEXT (29 Dec after 18:00): confirm public, then `metrics.py post` with slug `gajendra-full` (youtube, 2026-12-29). Instagram +
   Facebook: the owner posts by hand (approved caption in publish.md); register those links when the owner sends them.
+
+## 2026-12-29: Full video scheduled 29 Dec DELETED by the owner
+- Owner (main session, 29 Dec): "I have deleted 29th Dec short, because this was done already and it is live in YT".
+  https://youtube.com/shorts/ECFu2YEelKY no longer exists; do NOT register `gajendra-full` for 29 Dec.
+- A Gajendra full video was already live on YouTube, but the repo had no record of it (`docs/posts.csv` has only Eps 1-3).
+  Asked the owner for its link to register it.
