@@ -392,5 +392,6 @@ schedule in Studio (steps in the Ep 2 / Ep 3 entries) → `metrics.py post` with
 ## 2026-12-29: Full video scheduled 29 Dec DELETED by the owner
 - Owner (main session, 29 Dec): "I have deleted 29th Dec short, because this was done already and it is live in YT".
   https://youtube.com/shorts/ECFu2YEelKY no longer exists; do NOT register `gajendra-full` for 29 Dec.
-- A Gajendra full video was already live on YouTube, but the repo had no record of it (`docs/posts.csv` has only Eps 1-3).
-  Asked the owner for its link to register it.
+- Checked YouTube Studio 29 Dec (read-only): Videos tab has only the Samudra Manthan full story; Shorts tab has Gajendra
+  Eps 1-3 (and Kanuma, scheduled), no Gajendra full video. So the owner's point: the story was already live as Eps 1-3
+  ("this was done way earlier"); a joined re-post was redundant. Nothing to register.
