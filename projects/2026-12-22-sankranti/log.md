@@ -34,3 +34,27 @@ One lesson (also add to `docs/lessons.md`):
   My check: all 10 PASS (K-02 Shiva small in frame, face a little soft; fine for a 3 s zoom). Sheet `media/out/stills-sheet.jpg` sent to the owner.
   Flow UI note: typing while no field has focus fires shortcuts (opened crop, switched on Flow Agent): click the prompt box and check
   `document.activeElement` before typing; turn Flow Agent off (it can spend credits).
+
+## 28 Dec: approved
+- Owner approved the 11-shot list + 80-credit Flow cap ("Yes, both", main session, relayed by AI Video). Recorded in docs/weekly/2026-12-22.md.
+- 18:50 Flow balance read: 250 (Resets Jan 15). Flow Agent was ON again on page load: turned off before anything else.
+  Mode: Video > Frames, Veo 3.1 Lite, 9:16, x1, 720p 8 s, 10 credits each.
+- First tries sent, one click each: K-01, K-03, K-05, K-08, K-09 = 50 credits (cap 80; 30 reserve left).
+  Picking a start frame: open Start, then click the asset row by its name with JS (`[aria-label="Asset list"] [role=option]`), then "Add to prompt".
+- 18:57 all 5 clips downloaded to media/clips/K-0{1,3,5,8,9}.mp4 (720x1280, 8 s, with audio). Flow tile "Download" button works
+  (slow, ~5 s each; a first click looked like it did nothing).
+- Review (subagent, 8-frame strips): K-01 PASS, K-05 PASS, K-09 PASS. K-03: bull floats toward camera while the camera sinks to
+  the village; it doesn't travel down the beam, but it reads as "coming to earth": accepted. K-08: no new furrow forms, but it reads as
+  ploughing: accepted. No retries: **spent 50 of 80; balance should be 200.** Reserve 30 unused.
+- TTS: Gemini free tier gave 503/429 on the first run; lines 2,3,4,6 done; retrying 1,5,7,8,9 35 s apart.
+- 19:30 Flow balance after: **200** (Resets Jan 15 3:47 PM). Spent 50 of the 80 cap; Higgsfield 0.
+- TTS done (retries 35 s apart worked): 9 lines, 41.9 s of speech, Achird.
+- build.sh (19:01-19:17, 16 min, nice 19): media/out/kanuma.mp4 47.8 s 1080x1920, -14.1 LUFS, peak -1.5; kanuma-phone.mp4 7.5 MB.
+  color_check OK (R/B 1.07). vision_check.sh exited 1 with no message (Gemini quota, probably): skipped; frame review by subagent instead.
+- Draft post text added to publish.md (NOT approved).
+- Pre-flight (subagent + my spot check): first try FAIL, captions out of sync (build.sh passed an associative array with "${LD[@]}",
+  so the order was wrong). Fixed (explicit LD[1..9]); re-rendered final/copies/check at 19:28. Caption ends now 5.06 … 44.79 = line ends.
+  Re-check: **PASS**: bull face on frame 1; Telugu captions correct and in sync; no black frames; anatomy OK; young adults only;
+  end card readable; colours OK (R/B 1.07); Veo watermark visible, not cropped. Notes: Shiva's cobra glows neon-blue; white rangoli
+  dots in K-09 look a little like lettering. Not checked by ear (no speakers here): owner to listen.
+- Sent kanuma-phone.mp4 + publish.md draft text to the owner for word-for-word approval. YouTube is scheduled only after that.

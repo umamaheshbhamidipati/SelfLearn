@@ -1,4 +1,4 @@
-# Shots: Sankranti 2027 "కనుమ కథ: నంది పొరపాటు" (DRAFT 22 Dec, waiting for the owner's OK: `docs/weekly/2026-12-22.md`)
+# Shots: Sankranti 2027 "కనుమ కథ: నంది పొరపాటు" (APPROVED 28 Dec, cap 80: `docs/weekly/2026-12-22.md`)
 
 Cap proposed: **Flow Veo 3.1 Lite 720p 80 credits** (one Approve per clip, never "Always approve", no 1080p, stop at 80),
 Higgsfield 0, stills 0. Anything not in this table needs a new owner OK.
