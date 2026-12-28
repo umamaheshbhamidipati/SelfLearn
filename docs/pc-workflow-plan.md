@@ -81,3 +81,4 @@ Realme 12 Pro: record 1080p (30 fps), steady, good light, voice clear. Quick cut
 - Runtime → Change runtime type (welcome notebook, cancelled, nothing saved): **G4 GPU selectable**, also A100, L4, T4, v5e-1/v6e-1 TPU. H100 greyed out ("Upgrade to Google AI Ultra").
 - G4 = RTX PRO 6000, 96 GB; third-party figure ~10 units/hour, so ~20-24 h on the current balance. Not measured by us yet.
 - Possible uses: upscale 720p Veo clips to 1080p; open video models without Flow credits. Official Colab MCP server exists (Google, Mar 2026). Nothing installed yet; a first test needs the owner's OK.
+- **Owner, 28 Dec: "Yes, after Sankranti"** to a small 720p→1080p upscale test on one Gajendra clip (G4, ~1 hour of units, 0 Flow credits), once the Sankranti Short is approved and scheduled. Plan the test (tool, notebook, cost) and get the owner's OK on that plan before running anything on Colab.
