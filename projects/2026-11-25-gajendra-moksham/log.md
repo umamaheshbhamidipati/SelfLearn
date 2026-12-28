@@ -371,3 +371,20 @@ schedule in Studio (steps in the Ep 2 / Ep 3 entries) → `metrics.py post` with
 - Sent ~16:30: Telegram sendVideo (200) + notify-phone x3 (PASS summary + questions; YouTube title/description; IG/FB caption).
   Asked: word-for-word OK, post time (suggested Wed 23 Dec 18:00 IST), upload = 9.4 MB HEVC unless the owner picks the full file.
   **WAITING** for the owner. Nothing uploaded or scheduled.
+
+## 2026-12-28 ~18:45: Full video APPROVED, YouTube Tue 29 Dec 18:00 IST
+- Owner (relayed by the main session, quoted): "Yes, both", to "Approve both, with the Gajendra full video on YouTube Tue 29 Dec
+  at 18:00?" (Gajendra part = YouTube title/description + IG/FB caption exactly as sent to Telegram 22 Dec). `publish.md` Full
+  video section checked unchanged in git since 0dbbb56. Upload copy: `gajendra-full-yt.mp4` (9.4 MB HEVC; no full-quality request).
+
+## 2026-12-28 ~18:50-19:05: Full video SCHEDULED on YouTube
+- UmaAI Studio: **https://youtube.com/shorts/ECFu2YEelKY**, public **Tue 29 Dec 2026 6:00 PM** ("Video scheduled … December 29,
+  2026 at 6:00PM"; browser TZ Asia/Calcutta), private until then. Upload file `media/out/gajendra-full-yt.mp4` (9.4 MB HEVC, 2:05).
+- Title and description set via JS and read back on the edit page: title exact; description identical to the approved text
+  (1298 UTF-16 units = 1295 code points + 3 emoji surrogates; chapters 00:00/00:40/01:17 present). AI use = Yes; not made for
+  kids; no age restriction; playlists Gajendra Moksham + Devotional Stories ("2 playlists"). Visibility: Scheduled. Checks were
+  still running at schedule time.
+- Gotchas this time: the upload URL `.../videos/upload?d=ud` opens the dialog directly; the date defaulted to the next day, the
+  time to 12:00 AM: 6:00 PM picked from the list (as in Ep 3). Navigating away while "Saving" is blocked by a Leave-site dialog: wait.
+- NEXT (29 Dec after 18:00): confirm public, then `metrics.py post` with slug `gajendra-full` (youtube, 2026-12-29). Instagram +
+  Facebook: the owner posts by hand (approved caption in publish.md); register those links when the owner sends them.

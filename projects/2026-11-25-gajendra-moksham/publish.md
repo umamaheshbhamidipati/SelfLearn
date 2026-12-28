@@ -109,7 +109,9 @@ YouTube description: the caption above with the last line replaced by
 #shorts #GajendraMoksham #LordVishnu #SudarshanaChakra #TeluguDevotional #Bhagavatam #TeluguBhakti #AIvideo
 Altered or synthetic content: YES. Not made for kids. Playlists: as Eps 1-2. Post date: Thu 10 Dec 18:00 IST.
 
-# Full video (Eps 1-3 joined), DRAFT 22 Dec 2026, NOT approved: the owner approves word for word + a post time
+# Full video (Eps 1-3 joined), drafted 22 Dec 2026
+APPROVED by the owner 28 Dec (relayed by the main session, quoted): "Yes, both", to "Approve both, with the Gajendra full video on YouTube Tue 29 Dec at 18:00?" (= this text exactly as sent to Telegram on 22 Dec; unchanged in git since 0dbbb56). YouTube: Tue 29 Dec 2026 18:00 IST, upload copy `gajendra-full-yt.mp4` (9.4 MB HEVC).
+YouTube SCHEDULED 28 Dec ~19:00: https://youtube.com/shorts/ECFu2YEelKY, public Tue 29 Dec 2026 6:00 PM (IST).
 File: `media/out/gajendra-full.mp4` (1080x1920, 2:05, `build_full.sh`); YouTube upload copy `gajendra-full-yt.mp4` (HEVC <10 MB);
 phone preview `gajendra-full-phone.mp4`. 9:16 and under 3 min, so YouTube files it as a Short. 0 credits. No music.
 Ep 1 and Ep 2 are cut where their spoken teaser ("తర్వాతి భాగంలో… X") starts, so their end cards are gone; one end card
